@@ -1,0 +1,30 @@
+name = 测速专用
+routing = 0
+# Dedicated speedtest rule set. Bind ONLY this rule to the node you want to benchmark
+# (e.g. ZgoCloud-LAX-9929 or realm single-hop) without switching your AI residential exit.
+# Anywhere types: 0 IPv4 CIDR, 1 IPv6 CIDR, 2 Domain Suffix, 3 Domain Keyword
+
+# Fast.com (Netflix Open Connect — nflxvideo.net carries the actual speedtest payload)
+2, fast.com
+2, nflxvideo.net
+
+# Cloudflare Speedtest (precise subdomain only)
+2, speed.cloudflare.com
+
+# Speedtest by Ookla
+2, speedtest.net
+2, ooklaserver.net
+2, cdnst.net
+2, speedtestcustom.com
+
+# Bufferbloat / M-Lab / 常用海外测速站
+2, waveform.com
+2, speed.is
+2, openspeedtest.com
+2, librespeed.org
+2, measurementlab.net
+2, nperf.com
+2, testmy.net
+2, speedcheck.org
+2, meter.net
+2, mensura.cdn-apple.com
