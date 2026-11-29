@@ -186,19 +186,64 @@ routing = 1
 2, pddpic.com
 2, dewu.com
 2, vip.com
+2, zhuanzhuan.com
+2, smzdm.com
+2, samsclub.cn
+2, ddxq.mobi
+2, pupumall.com
 2, sf-express.com
+2, zto.com
+2, yto.net.cn
+2, yundaex.com
+2, sto.cn
+2, jtexpress.com.cn
+2, fcbox.com
 2, 12306.cn
+2, gov.cn
 2, didichuxing.com
+2, hellobike.com
+2, hello-inc.com
+2, t3go.cn
+2, caocaokeji.cn
 2, ctrip.com
 2, qunar.com
+2, fliggy.com
+2, ly.com
+2, umetrip.com
+2, variflight.com
+2, airchina.com.cn
+2, csair.com
+2, ceair.com
 2, meituan.com
 2, meituan.net
 2, dianping.com
 2, ele.me
 2, elemecdn.com
 2, freshhema.com
+2, luckincoffee.com
+2, mcdonalds.com.cn
+2, yumchina.com
+2, starbucks.com.cn
+2, maoyan.com
+2, damai.cn
 
-# ===== 社交 / 内容社区 / 音视频 / 智能家居 =====
+# ===== 运营商营业厅（联通 / 移动 / 电信）=====
+2, 10010.com
+2, chinaunicom.com
+2, wo.cn
+2, 10086.cn
+2, chinamobile.com
+2, migu.cn
+2, 189.cn
+2, chinatelecom.com.cn
+
+# ===== 社交 / 内容社区 / 短视频 / 音视频 / 运动 / 智能家居 =====
+2, kuaishou.com
+2, kwai.com
+2, yximgs.com
+2, gifshow.com
+2, ksapisrv.com
+2, kwaicdn.com
 2, xiaohongshu.com
 2, xhscdn.com
 2, weibo.com
@@ -209,6 +254,14 @@ routing = 1
 2, zhimg.com
 2, douban.com
 2, doubanio.com
+2, hupu.com
+2, soulapp.cn
+2, zhipin.com
+2, maimai.cn
+2, fanqienovel.com
+2, fqnovel.com
+2, gotokeep.com
+2, keepcdn.com
 2, iqiyi.com
 2, iqiyipic.com
 2, mgtv.com
@@ -222,6 +275,10 @@ routing = 1
 2, mi.com
 2, mi-img.com
 2, mifile.cn
+2, hicloud.com
+2, vmall.com
+2, midea.com
+2, tuyacn.com
 
 # ===== 银行与证券 =====
 2, icbc.com.cn
