@@ -1,0 +1,65 @@
+name = 高频极速浏览
+routing = 0
+# Dedicated low-latency browsing & media CDN rule set.
+# Bind this rule (along with 04-Overseas-Dev) to a 30-50ms HK/JP/TW airport node
+# for instant page loads, while keeping AI accounts locked on the US residential IP.
+# Anywhere types: 0 IPv4 CIDR, 1 IPv6 CIDR, 2 Domain Suffix, 3 Domain Keyword
+
+# ===== YouTube 与视频/图片媒体 =====
+2, youtube.com
+2, youtu.be
+2, googlevideo.com
+2, ytimg.com
+2, ggpht.com
+2, youtubei.googleapis.com
+2, vimeo.com
+2, vimeocdn.com
+
+# ===== X/Twitter 纯静态图片与视频 CDN（不含登录主域 x.com）=====
+2, pbs.twimg.com
+2, video.twimg.com
+2, abs.twimg.com
+
+# ===== 阿里国际 / Qwen（亚洲节点直达，不绕美西）=====
+2, qwen.ai
+2, qwenlm.ai
+2, alibabacloud.com
+
+# ===== 百科 / 技术文档 / 问答 / 资讯 =====
+2, wikipedia.org
+2, wikimedia.org
+2, stackoverflow.com
+2, stackexchange.com
+2, sstatic.net
+2, medium.com
+2, miro.medium.com
+2, dev.to
+2, substack.com
+2, substackcdn.com
+2, news.ycombinator.com
+2, mozilla.org
+2, mdn.mozilla.net
+2, docs.python.org
+2, rust-lang.org
+2, go.dev
+2, nodejs.org
+2, react.dev
+2, nextjs.org
+2, tailwindcss.com
+2, vuejs.org
+2, docker.com
+2, kubernetes.io
+2, archlinux.org
+2, debian.org
+2, ubuntu.com
+
+# ===== 通用前端静态资源与开源 CDN =====
+2, jsdelivr.net
+2, unpkg.com
+2, cdnjs.cloudflare.com
+2, fonts.googleapis.com
+2, fonts.gstatic.com
+2, gravatar.com
+2, imgur.com
+2, unsplash.com
+2, pexels.com
