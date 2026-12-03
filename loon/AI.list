@@ -1,0 +1,180 @@
+# Songxiaor Custom Loon AI & TRAE Rules (synced from anywhere-v2)
+
+# --- Source: anywhere-v2/01-AI-Residential.arrs ---
+# 仅保留高风控核心账号资产：全套海外 AI + Google/Gemini + X(Twitter)运营 + 支付与人机校验
+# 已剥离：Telegram(移交海外通讯社交)、GitHub/npm/brew(移交海外开发与工具)、IP检测(移交IP纯净度检测)、高危宽泛关键词与公共CDN
+# Anywhere types: 0 IPv4 CIDR, 1 IPv6 CIDR, 2 Domain Suffix, 3 Domain Keyword
+# ===== Anthropic / Claude =====
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,anthropic-ai.com
+DOMAIN-SUFFIX,anthropic.services
+DOMAIN-SUFFIX,anthropic-com.ghost.io
+DOMAIN-SUFFIX,anthropic.com.cdn.cloudflare.net
+DOMAIN-SUFFIX,servd-anthropic-website.b-cdn.net
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,claudemcpclient.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,modelcontextprotocol.io
+DOMAIN-SUFFIX,modelcontextprotocol.com
+DOMAIN-SUFFIX,modelcontextprotocol.net
+DOMAIN-SUFFIX,modelcontextprotocol.org
+DOMAIN-SUFFIX,ant.dev
+DOMAIN-SUFFIX,antspace.dev
+DOMAIN-KEYWORD,anthropic
+DOMAIN-KEYWORD,claude
+IP-CIDR,160.79.104.0/21,no-resolve
+IP-CIDR,153.61.224.0/22,no-resolve
+IP-CIDR,153.61.208.0/20,no-resolve
+IP-CIDR6,2607:6bc0::/32,no-resolve
+# ===== OpenAI / ChatGPT / Sora =====
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+DOMAIN-SUFFIX,openaicom.imgix.net
+DOMAIN-SUFFIX,openaicomproductionae4b.blob.core.windows.net
+DOMAIN-SUFFIX,production-openaicom-storage.azureedge.net
+DOMAIN-SUFFIX,openaiassets.blob.core.windows.net
+DOMAIN-SUFFIX,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
+DOMAIN-SUFFIX,chat.openai.com.cdn.cloudflare.net
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,chatgpt.site
+DOMAIN-SUFFIX,chatgpt.livekit.cloud
+DOMAIN-SUFFIX,host.livekit.cloud
+DOMAIN-SUFFIX,turn.livekit.cloud
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,oaistatsig.com
+DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,chat.com
+DOMAIN-KEYWORD,openai
+DOMAIN-KEYWORD,chatgpt-async-webps-prod
+# ===== Google / Gemini / Antigravity / Gmail（YouTube 已在内置规则单独分流）=====
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,ggpht.com
+DOMAIN-SUFFIX,withgoogle.com
+DOMAIN-SUFFIX,googlesource.com
+DOMAIN-SUFFIX,gmail.com
+DOMAIN-SUFFIX,googlemail.com
+DOMAIN-SUFFIX,ai.google.dev
+DOMAIN-SUFFIX,ai.studio
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,flow.google
+DOMAIN-SUFFIX,gemini.google
+DOMAIN-KEYWORD,antigravity
+# ===== X (Twitter) 运营与 Grok =====
+DOMAIN-SUFFIX,x.com
+DOMAIN-SUFFIX,twitter.com
+DOMAIN-SUFFIX,twimg.com
+DOMAIN-SUFFIX,t.co
+DOMAIN-SUFFIX,twttr.com
+DOMAIN-SUFFIX,tweetdeck.com
+DOMAIN-SUFFIX,twitteroauth.com
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grokipedia.com
+# ===== Cursor / GitHub Copilot / 微软登录 =====
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursorvm.com
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,copilot-proxy.githubusercontent.com
+DOMAIN-SUFFIX,copilot-workspace.githubnext.com
+DOMAIN-SUFFIX,outlook.com
+DOMAIN-SUFFIX,outlook.office.com
+DOMAIN-SUFFIX,outlook.office365.com
+DOMAIN-SUFFIX,smtp.office365.com
+DOMAIN-SUFFIX,hotmail.com
+DOMAIN-SUFFIX,login.microsoftonline.com
+DOMAIN-SUFFIX,login.live.com
+DOMAIN-SUFFIX,signup.live.com
+DOMAIN-SUFFIX,account.live.com
+DOMAIN-SUFFIX,account.microsoft.com
+# ===== 认证 / 支付 / 人机校验 / AI 依赖基础设施 =====
+DOMAIN-SUFFIX,challenges.cloudflare.com
+DOMAIN-SUFFIX,turnstile.cloudflare.com
+DOMAIN-SUFFIX,nel.cloudflare.com
+DOMAIN-SUFFIX,static.cloudflareinsights.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,arkoselabs.com
+DOMAIN-SUFFIX,auth0.com
+DOMAIN-SUFFIX,workos.com
+DOMAIN-SUFFIX,workoscdn.com
+DOMAIN-SUFFIX,workos.imgix.net
+DOMAIN-SUFFIX,clerk.com
+DOMAIN-SUFFIX,clerk.accounts.dev
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,stripecdn.com
+DOMAIN-SUFFIX,appleid.apple.com
+DOMAIN-SUFFIX,pay.apple.com
+DOMAIN-SUFFIX,humb.apple.com
+DOMAIN-SUFFIX,withpersona.com
+DOMAIN-SUFFIX,frompersona.com
+DOMAIN-SUFFIX,identrust.com
+DOMAIN-SUFFIX,featuregates.org
+DOMAIN-SUFFIX,featureassets.org
+DOMAIN-SUFFIX,prodregistryv2.org
+DOMAIN-SUFFIX,statsig.com
+DOMAIN-SUFFIX,statsigapi.net
+DOMAIN-SUFFIX,segment.io
+DOMAIN-SUFFIX,segment.com
+DOMAIN-SUFFIX,sentry.io
+DOMAIN-SUFFIX,datadoghq.com
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN-SUFFIX,intercomassets.com
+DOMAIN-SUFFIX,usefathom.com
+DOMAIN-SUFFIX,growthbook.io
+DOMAIN-SUFFIX,launchdarkly.com
+DOMAIN-SUFFIX,algolia.net
+IP-CIDR,199.47.142.0/23,no-resolve
+IP-CIDR,24.199.123.28/32,no-resolve
+IP-CIDR,64.23.132.171/32,no-resolve
+IP-CIDR6,2604:f20::/32,no-resolve
+
+# --- Source: anywhere-v2/03-TRAE.arrs ---
+# TRAE Work / TRAE SOLO strict-isolation routing rules.
+# Assign this rule set to a Japan node in Anywhere.
+# Shared third-party APIs are deliberately excluded to avoid affecting other apps.
+# Anywhere types: 0 IPv4 CIDR, 1 IPv6 CIDR, 2 Domain Suffix, 3 Domain Keyword
+# TRAE first-party services, regional clusters, authentication, CDN and sharing.
+DOMAIN-SUFFIX,trae.ai
+DOMAIN-SUFFIX,traeapi.us
+DOMAIN-SUFFIX,traecdn.us
+DOMAIN-SUFFIX,traecontent.com
+DOMAIN-SUFFIX,trae.com
+DOMAIN-SUFFIX,traeai.us
+DOMAIN-SUFFIX,solo-deeplink.ai
+# Dedicated ByteDance international hosts used by TRAE.
+DOMAIN-SUFFIX,icube-api-sg.tiktok-row.net
+DOMAIN-SUFFIX,ide-market-us.tiktok-row.net
+DOMAIN-SUFFIX,ide-us.tiktok-row.net
+DOMAIN-SUFFIX,p-icube-feecback-oversea-sg.tiktok-row.net
+DOMAIN-SUFFIX,solo-web.tiktok-row.net
+DOMAIN-SUFFIX,copilot-sg-og.byteintl.net
+DOMAIN-SUFFIX,copilot-og.byteintl.net
+DOMAIN-SUFFIX,copilot-sg.byteintl.net
+DOMAIN-SUFFIX,copilot.byteintl.net
+DOMAIN-SUFFIX,copilot-cn.bytedance.net
+DOMAIN-SUFFIX,icube-api.bytedance.net
+DOMAIN-SUFFIX,ide-market.bytedance.net
+DOMAIN-SUFFIX,cdn-tos.bytedance.net
+DOMAIN-SUFFIX,tosv.tiktokd.org
+# TRAE voice and marketplace assets.
+DOMAIN-SUFFIX,voice.ap-southeast-1.bytepluses.com
+DOMAIN-SUFFIX,p16-market-sg.ibyteimg.com

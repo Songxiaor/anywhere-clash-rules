@@ -1,0 +1,57 @@
+# Songxiaor Custom Loon IP Purity Check Rules (synced from anywhere-v2)
+
+# --- Source: anywhere-v2/02-IP-Purity-Check.arrs ---
+# IP purity / echo sites. Route this rule set to the SAME exit as AI落地-纯净家宽
+# (the residential / landing node), so these sites report the IP that Claude/ChatGPT/Gemini see.
+# Anywhere types: 0 IPv4 CIDR, 1 IPv6 CIDR, 2 Domain Suffix, 3 Domain Keyword
+# 纯净度 / 风险评分
+DOMAIN-SUFFIX,net.coffee
+DOMAIN-SUFFIX,webshare.io
+DOMAIN-SUFFIX,ping0.cc
+DOMAIN-SUFFIX,ipqualityscore.com
+DOMAIN-SUFFIX,scamalytics.com
+DOMAIN-SUFFIX,iphey.com
+DOMAIN-SUFFIX,pixelscan.net
+DOMAIN-SUFFIX,browserscan.net
+DOMAIN-SUFFIX,whoer.net
+DOMAIN-SUFFIX,browserleaks.com
+DOMAIN-SUFFIX,proxycheck.io
+DOMAIN-SUFFIX,abuseipdb.com
+DOMAIN-SUFFIX,ippure.com
+DOMAIN-SUFFIX,ipcheck.ing
+DOMAIN-SUFFIX,ipleak.net
+# IP 归属 / 定位库
+DOMAIN-SUFFIX,ipinfo.io
+DOMAIN-SUFFIX,ip2location.com
+DOMAIN-SUFFIX,db-ip.com
+DOMAIN-SUFFIX,maxmind.com
+DOMAIN-SUFFIX,iplocation.net
+DOMAIN-SUFFIX,iplocation.io
+DOMAIN-SUFFIX,ip-api.com
+DOMAIN-SUFFIX,ipapi.co
+DOMAIN-SUFFIX,ipapi.is
+DOMAIN-SUFFIX,ipdata.co
+DOMAIN-SUFFIX,ipwho.is
+DOMAIN-SUFFIX,ipregistry.co
+DOMAIN-SUFFIX,ip.sb
+DOMAIN-SUFFIX,ip.gs
+DOMAIN-SUFFIX,ip125.com
+DOMAIN-SUFFIX,ipaddress.my
+DOMAIN-SUFFIX,ipaddress.com
+DOMAIN-SUFFIX,iplark.com
+# IP 回显
+DOMAIN-SUFFIX,whatismyipaddress.com
+DOMAIN-SUFFIX,whatismyip.com
+DOMAIN-SUFFIX,myip.com
+DOMAIN-SUFFIX,ifconfig.me
+DOMAIN-SUFFIX,ifconfig.co
+DOMAIN-SUFFIX,ipify.org
+DOMAIN-SUFFIX,2ip.io
+DOMAIN-SUFFIX,ip.skk.moe
+DOMAIN-SUFFIX,test-ipv6.com
+DOMAIN-SUFFIX,cf-ns.com
+# 国内 IP 查询站（要看到落地 IP，所以也走家宽代理）
+DOMAIN-SUFFIX,ip.cn
+DOMAIN-SUFFIX,ip138.com
+DOMAIN-SUFFIX,ipip.net
+DOMAIN-SUFFIX,ipw.cn
