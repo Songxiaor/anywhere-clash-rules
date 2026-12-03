@@ -6,6 +6,8 @@
 
 Anywhere 用户继续用 [`anywhere/*.arrs`](anywhere/)，和 Clash 包独立维护，**不会自动同步**。要更新 Clash 包时在本机运行 `python3 scripts/build.py` 再提交。
 
+FlClash 用户看 [`flclash/`](flclash/)：按 App 分组的模板，填入自己的机场订阅就能用。
+
 ## 九条规则（按匹配顺序）
 
 越靠前越优先。AI / TRAE / 开发者 会盖过后面的国内直连和 GFW 列表。

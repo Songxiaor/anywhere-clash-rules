@@ -1,0 +1,771 @@
+# FlClash / Mihomo 分流模板：不含任何节点。
+# 用之前只改一处：把下面「在这里粘贴你的机场订阅链接」换成你自己的链接。
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: false
+unified-delay: true
+tcp-concurrent: true
+find-process-mode: strict
+
+tun:
+  enable: true
+  stack: system
+  auto-route: true
+  auto-detect-interface: true
+  strict-route: true
+  dns-hijack:
+    - "any:53"
+    - "tcp://any:53"
+
+sniffer:
+  enable: true
+  parse-pure-ip: true
+  override-destination: true
+  sniff:
+    HTTP:
+      ports: [80, 8080-8880]
+      override-destination: true
+    TLS:
+      ports: [443, 8443]
+    QUIC:
+      ports: [443, 8443]
+  skip-domain:
+    - "Mijia Cloud"
+    - "+.apple.com"
+    - "+.easebar.com"
+    - "+.netease.im"
+    - "+.ys7.com"
+dns:
+  enable: true
+  ipv6: false
+  respect-rules: true
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+    - "+.lan"
+    - "+.local"
+    - "+.home.arpa"
+    - "+.in-addr.arpa"
+    - "+.ip6.arpa"
+    - "mask.icloud.com"
+    - "mask-h2.icloud.com"
+    - "localhost.ptlogin2.qq.com"
+    - "localhost.weixin.qq.com"
+    - "dns.weixin.qq.com"
+    - "dns.weixin.qq.com.cn"
+    - "multimedia.nt.qq.com.cn"
+    - "+.qpic.cn"
+    - "+.qlogo.cn"
+    - "+.srv.nintendo.net"
+    - "+.stun.playstation.net"
+    - "time.*.com"
+    - "time.*.gov"
+    - "time.*.apple.com"
+    - "ntp.*.com"
+    - "+.pool.ntp.org"
+    - "+.easebar.com"
+    - "+.netease.im"
+    - "+.163yun.com"
+    - "+.ys7.com"
+    - "+.ezvizlife.com"
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  proxy-server-nameserver:
+    - "https://223.5.5.5/dns-query#DIRECT"
+    - "https://223.6.6.6/dns-query#DIRECT"
+  direct-nameserver-follow-policy: false
+  direct-nameserver:
+    - "https://223.5.5.5/dns-query#DIRECT"
+    - "https://223.6.6.6/dns-query#DIRECT"
+  nameserver-policy:
+    "+.lan": system
+    "+.local": system
+    "+.home.arpa": system
+    "+.in-addr.arpa": system
+    "+.ip6.arpa": system
+    "mask.icloud.com": "rcode://name_error"
+    "mask-h2.icloud.com": "rcode://name_error"
+    "rule-set:ChinaMaxDomain":
+      - "https://223.5.5.5/dns-query#DIRECT"
+      - "https://223.6.6.6/dns-query#DIRECT"
+  nameserver:
+    - "https://1.1.1.1/dns-query#默认线路"
+    - "https://dns.google/dns-query#默认线路"
+
+# ===== 三家机场自动订阅 =====
+
+proxy-providers:
+  我的机场:
+    type: http
+    url: "在这里粘贴你的机场订阅链接"
+    path: ./providers/my-airport.yaml
+    interval: 86400
+    header:
+      User-Agent:
+        - "clash.meta/1.19.33"
+    exclude-filter: "(?i)(剩余|到期|官网|套餐|流量|群|通知|重置|地址|失效|客服)"
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 300
+
+proxy-groups:
+  - name: "默认线路"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Final.png"
+    proxies:
+      - "亚洲高速自动"
+      - "新加坡"
+      - "日本"
+      - "香港"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "马来西亚"
+      - "其他地区"
+
+  - name: "Claude"
+    type: select
+    icon: "https://cdn.jsdelivr.net/gh/lobehub/lobe-icons@master/packages/static-png/light/claude-color.png"
+    proxies:
+      - "美国"
+      - "日本"
+      - "新加坡"
+      - "台湾"
+      - "韩国"
+      - "马来西亚"
+      - "其他地区"
+      - "默认线路"
+
+  - name: "测速专用"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Speedtest.png"
+    proxies:
+      - "默认线路"
+      - "亚洲高速自动"
+      - "新加坡"
+      - "日本"
+      - "香港"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "马来西亚"
+      - "其他地区"
+    use:
+      - 我的机场
+
+  - name: "ChatGPT"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/ChatGPT.png"
+    proxies:
+      - "美国"
+      - "日本"
+      - "新加坡"
+      - "台湾"
+      - "韩国"
+      - "马来西亚"
+      - "其他地区"
+      - "默认线路"
+
+  - name: "AI落地"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bot.png"
+    proxies:
+      - "美国"
+      - "日本"
+      - "新加坡"
+      - "台湾"
+      - "韩国"
+      - "马来西亚"
+      - "其他地区"
+      - "默认线路"
+
+  - name: "Google"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Search.png"
+    proxies:
+      - "默认线路"
+      - "亚洲高速自动"
+      - "新加坡"
+      - "日本"
+      - "香港"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "马来西亚"
+      - "其他地区"
+
+  - name: "TRAE"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Magic.png"
+    proxies:
+      - "默认线路"
+      - "亚洲高速自动"
+      - "新加坡"
+      - "日本"
+      - "香港"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "马来西亚"
+      - "其他地区"
+
+  - name: "Telegram"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png"
+    proxies:
+      - "亚洲高速自动"
+      - "默认线路"
+      - "新加坡"
+      - "日本"
+      - "香港"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "马来西亚"
+      - "其他地区"
+
+  - name: "海外开发与工具"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/GitHub.png"
+    proxies:
+      - "默认线路"
+      - "亚洲高速自动"
+      - "新加坡"
+      - "日本"
+      - "香港"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "马来西亚"
+      - "其他地区"
+
+  - name: "X"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/X.png"
+    proxies:
+      - "默认线路"
+      - "亚洲高速自动"
+      - "新加坡"
+      - "日本"
+      - "香港"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "马来西亚"
+      - "其他地区"
+
+  - name: "海外通讯社交"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Discord.png"
+    proxies:
+      - "默认线路"
+      - "亚洲高速自动"
+      - "新加坡"
+      - "日本"
+      - "香港"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "马来西亚"
+      - "其他地区"
+
+  - name: "Netflix"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Netflix.png"
+    proxies:
+      - "默认线路"
+      - "亚洲高速自动"
+      - "新加坡"
+      - "日本"
+      - "香港"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "马来西亚"
+      - "其他地区"
+
+  - name: "IP纯净度检测"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Scholar.png"
+    proxies:
+      - "默认线路"
+      - "亚洲高速自动"
+      - "新加坡"
+      - "日本"
+      - "香港"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "马来西亚"
+      - "其他地区"
+    use:
+      - 我的机场
+
+  - name: "YouTube"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube.png"
+    proxies:
+      - "亚洲高速自动"
+      - "默认线路"
+      - "新加坡"
+      - "日本"
+      - "香港"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "马来西亚"
+      - "其他地区"
+
+  - name: "Apple下载直连"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png"
+    proxies:
+      - "DIRECT"
+      - "默认线路"
+      - "亚洲高速自动"
+
+  - name: "TikTok"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png"
+    proxies:
+      - "默认线路"
+      - "亚洲高速自动"
+      - "新加坡"
+      - "日本"
+      - "香港"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "马来西亚"
+      - "其他地区"
+
+  - name: "国内应用直连"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/China_Map.png"
+    proxies:
+      - "DIRECT"
+      - "默认线路"
+      - "亚洲高速自动"
+
+  - name: "Spotify"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Spotify.png"
+    proxies:
+      - "默认线路"
+      - "亚洲高速自动"
+      - "新加坡"
+      - "日本"
+      - "香港"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "马来西亚"
+      - "其他地区"
+
+  - name: "高频极速浏览"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Rocket.png"
+    proxies:
+      - "亚洲高速自动"
+      - "默认线路"
+      - "新加坡"
+      - "日本"
+      - "香港"
+      - "台湾"
+      - "韩国"
+      - "美国"
+      - "马来西亚"
+      - "其他地区"
+
+  - name: "新加坡"
+    type: url-test
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Singapore.png"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    use:
+      - 我的机场
+    filter: '(?i)(?:新加坡|Singapore|🇸🇬)'
+
+  - name: "日本"
+    type: url-test
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    use:
+      - 我的机场
+    filter: '(?i)(?:日本|Japan|🇯🇵)'
+
+  - name: "香港"
+    type: url-test
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    use:
+      - 我的机场
+    filter: '(?i)(?:香港|Hong[\s_-]*Kong|🇭🇰)'
+
+  - name: "台湾"
+    type: url-test
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Taiwan.png"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    use:
+      - 我的机场
+    filter: '(?i)(?:台湾|臺灣|Taiwan|\[TW\]|🇹🇼)'
+
+  - name: "韩国"
+    type: url-test
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Korea.png"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    use:
+      - 我的机场
+    filter: '(?i)(?:韩国|Korea|🇰🇷)'
+
+  - name: "美国"
+    type: url-test
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    use:
+      - 我的机场
+    filter: '(?i)(?:美国|United[\s_-]*States|🇺🇸)'
+    exclude-filter: '送中'
+
+  - name: "马来西亚"
+    type: url-test
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Malaysia.png"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    use:
+      - 我的机场
+    filter: '(?i)(?:马来西亚|Malaysia|🇲🇾)'
+
+  - name: "其他地区"
+    type: select
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/World_Map.png"
+    use:
+      - 我的机场
+    exclude-filter: '(?i)(?:新加坡|Singapore|🇸🇬|日本|Japan|🇯🇵|香港|Hong[\s_-]*Kong|🇭🇰|台湾|臺灣|Taiwan|\[TW\]|🇹🇼|韩国|Korea|🇰🇷|美国|United[\s_-]*States|🇺🇸|马来西亚|Malaysia|🇲🇾)'
+
+  - name: "亚洲高速自动"
+    type: url-test
+    icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+    use:
+      - 我的机场
+    filter: '(?i)(?:香港|Hong[\s_-]*Kong|🇭🇰|日本|Japan|🇯🇵|新加坡|Singapore|🇸🇬|台湾|臺灣|Taiwan|\[TW\]|🇹🇼)'
+
+rule-providers:
+  CnAppAd:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/flclash/rules/CnAppAd.list"
+    path: ./rulesets/my-CnAppAd.list
+    interval: 86400
+
+  Speedtest:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/flclash/rules/Speedtest.list"
+    path: ./rulesets/my-Speedtest.list
+    interval: 86400
+
+  Grok:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/flclash/rules/Grok.list"
+    path: ./rulesets/my-Grok.list
+    interval: 86400
+
+  Claude:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/flclash/rules/Claude.list"
+    path: ./rulesets/my-Claude.list
+    interval: 86400
+
+  ChatGPT:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/flclash/rules/ChatGPT.list"
+    path: ./rulesets/my-ChatGPT.list
+    interval: 86400
+
+  TRAE:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/flclash/rules/TRAE.list"
+    path: ./rulesets/my-TRAE.list
+    interval: 86400
+
+  LargeDownload:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/flclash/rules/LargeDownload.list"
+    path: ./rulesets/my-LargeDownload.list
+    interval: 86400
+
+  Gemini:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/flclash/rules/Gemini.list"
+    path: ./rulesets/my-Gemini.list
+    interval: 86400
+
+  Google:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/flclash/rules/Google.list"
+    path: ./rulesets/my-Google.list
+    interval: 86400
+
+  AppleDownload:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/flclash/rules/AppleDownload.list"
+    path: ./rulesets/my-AppleDownload.list
+    interval: 86400
+
+  CnApp:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/flclash/rules/CnApp.list"
+    path: ./rulesets/my-CnApp.list
+    interval: 86400
+
+  OverseasSocial:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/flclash/rules/OverseasSocial.list"
+    path: ./rulesets/my-OverseasSocial.list
+    interval: 86400
+
+  OverseasDev:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/flclash/rules/OverseasDev.list"
+    path: ./rulesets/my-OverseasDev.list
+    interval: 86400
+
+  FastBrowse:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/flclash/rules/FastBrowse.list"
+    path: ./rulesets/my-FastBrowse.list
+    interval: 86400
+
+  BlockHttpDNS:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/BlockHttpDNS/BlockHttpDNS.list"
+    path: ./rulesets/BlockHttpDNS.list
+    interval: 86400
+
+  AdvertisingLite:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/AdvertisingLite/AdvertisingLite.list"
+    path: ./rulesets/AdvertisingLite.list
+    interval: 86400
+
+  YouTube:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/YouTube/YouTube.list"
+    path: ./rulesets/YouTube.list
+    interval: 86400
+
+  MyAI:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/loon/AI.list"
+    path: ./rulesets/MyAI.list
+    interval: 86400
+
+  IPPurity:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/loon/IP-Purity-Check.list"
+    path: ./rulesets/IPPurity.list
+    interval: 86400
+
+  Netflix:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Netflix/Netflix.list"
+    path: ./rulesets/Netflix.list
+    interval: 86400
+
+  Spotify:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Spotify/Spotify.list"
+    path: ./rulesets/Spotify.list
+    interval: 86400
+
+  TikTok:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/TikTok/TikTok.list"
+    path: ./rulesets/TikTok.list
+    interval: 86400
+
+  Twitter:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Twitter/Twitter.list"
+    path: ./rulesets/Twitter.list
+    interval: 86400
+
+  Steam:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Steam/Steam.list"
+    path: ./rulesets/Steam.list
+    interval: 86400
+
+  Telegram:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Telegram/Telegram.list"
+    path: ./rulesets/Telegram.list
+    interval: 86400
+
+  Lan:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Lan/Lan.list"
+    path: ./rulesets/Lan.list
+    interval: 86400
+
+  AppleDomain:
+    type: http
+    behavior: domain
+    format: yaml
+    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple_Domain.yaml"
+    path: ./rulesets/Apple_Domain.yaml
+    interval: 86400
+
+  Apple:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Apple/Apple.list"
+    path: ./rulesets/Apple.list
+    interval: 86400
+
+  ChinaMaxDomain:
+    type: http
+    behavior: domain
+    format: yaml
+    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaMax/ChinaMax_Domain.yaml"
+    path: ./rulesets/ChinaMax_Domain.yaml
+    interval: 86400
+
+  ChinaMaxIP:
+    type: http
+    behavior: ipcidr
+    format: yaml
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.yaml"
+    path: ./rulesets/cn_ip.yaml
+    interval: 86400
+
+rules:
+  # 1. 全量阻断 IPv6
+  - IP-CIDR6,::/0,REJECT,no-resolve
+  # 2. 国内加密 DNS 入口固定直连（防止冷启动死锁）
+  - IP-CIDR,223.5.5.5/32,DIRECT,no-resolve
+  - IP-CIDR,223.6.6.6/32,DIRECT,no-resolve
+  # 3. 局域网与微信 HTTPDNS 兼容直连
+  - DOMAIN-SUFFIX,lan,DIRECT
+  - DOMAIN-SUFFIX,home.arpa,DIRECT
+  - DOMAIN-SUFFIX,in-addr.arpa,DIRECT
+  - DOMAIN-SUFFIX,ip6.arpa,DIRECT
+  - DOMAIN,localhost.weixin.qq.com,DIRECT
+  - DOMAIN,dns.weixin.qq.com,DIRECT
+  - DOMAIN,dns.weixin.qq.com.cn,DIRECT
+  # 4. WebRTC 防泄漏：拦截海外 STUN/TURN 探测端口（国内放行，不影响微信/会议）
+  - AND,((NETWORK,UDP),(DST-PORT,3478),(NOT,((RULE-SET,ChinaMaxIP)))),REJECT
+  - AND,((NETWORK,UDP),(DST-PORT,5349),(NOT,((RULE-SET,ChinaMaxIP)))),REJECT
+  - AND,((NETWORK,UDP),(DST-PORT,19302-19309),(NOT,((RULE-SET,ChinaMaxIP)))),REJECT
+  # 5. 拦截 App 私连 HttpDNS 与去广告
+  - RULE-SET,BlockHttpDNS,REJECT
+  - RULE-SET,AdvertisingLite,REJECT
+  # 国内 App 去广告
+  - RULE-SET,CnAppAd,REJECT,no-resolve
+  # 测速与 IP 检测
+  - RULE-SET,Speedtest,测速专用,no-resolve
+  - RULE-SET,IPPurity,IP纯净度检测
+  # App 独立分流
+  - RULE-SET,YouTube,YouTube
+  - RULE-SET,Grok,AI落地,no-resolve
+  - RULE-SET,Twitter,X
+  - RULE-SET,Claude,Claude,no-resolve
+  - RULE-SET,ChatGPT,ChatGPT,no-resolve
+  - RULE-SET,Telegram,Telegram
+  - RULE-SET,Netflix,Netflix
+  # TRAE（先于 TikTok，防止字节域名抢命中）
+  - RULE-SET,TRAE,TRAE,no-resolve
+  # TikTok / Spotify
+  - RULE-SET,TikTok,TikTok
+  - RULE-SET,Spotify,Spotify
+  - RULE-SET,LargeDownload,高频极速浏览,no-resolve
+  - RULE-SET,Steam,高频极速浏览
+  # Gemini 归 AI，其余 Google 归 Google
+  - RULE-SET,Gemini,AI落地,no-resolve
+  - RULE-SET,Google,Google,no-resolve
+  # 自定义分流
+  - RULE-SET,MyAI,AI落地
+  - RULE-SET,AppleDownload,Apple下载直连,no-resolve
+  - RULE-SET,CnApp,国内应用直连,no-resolve
+  - RULE-SET,OverseasSocial,海外通讯社交,no-resolve
+  - RULE-SET,OverseasDev,海外开发与工具,no-resolve
+  - RULE-SET,FastBrowse,高频极速浏览,no-resolve
+  # 其余国内与局域网后台直连（相当于国家分流：中国）
+  - RULE-SET,Lan,DIRECT
+  - RULE-SET,AppleDomain,DIRECT
+  - RULE-SET,Apple,DIRECT
+  - RULE-SET,ChinaMaxDomain,DIRECT
+  - RULE-SET,ChinaMaxIP,DIRECT
+  # 其余海外跟随默认线路
+  - MATCH,默认线路
