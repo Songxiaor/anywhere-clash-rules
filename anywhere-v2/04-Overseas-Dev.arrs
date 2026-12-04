@@ -22,22 +22,6 @@ routing = 0
 2, vsassets.io
 2, vscode-cdn.net
 
-# ===== AI 编程与 Agent 工具 =====
-2, onorca.dev
-2, kiro.dev
-2, opencode.ai
-2, usemagpie.ai
-2, zenmux.ai
-2, kilo.ai
-2, venice.ai
-2, commandcode.ai
-2, typesafe.ai
-2, charm.land
-2, stencil.so
-2, manus.im
-2, minimax.io
-2, openrouter.ai
-
 # ===== 效率与办公 =====
 2, notion.so
 2, figma.com

@@ -28,12 +28,12 @@
 | [Claude.list](rules/Claude.list) | Claude（23 条） |
 | [CnApp.list](rules/CnApp.list) | 国内应用（297 条） |
 | [CnAppAd.list](rules/CnAppAd.list) | 国内 App 去广告（82 条） |
-| [FastBrowse.list](rules/FastBrowse.list) | 高频极速浏览（48 条） |
-| [Gemini.list](rules/Gemini.list) | Gemini（15 条） |
+| [FastBrowse.list](rules/FastBrowse.list) | 高频极速浏览（46 条） |
+| [Gemini.list](rules/Gemini.list) | Gemini（48 条） |
 | [Google.list](rules/Google.list) | Google（12 条） |
-| [Grok.list](rules/Grok.list) | Grok（3 条） |
+| [Grok.list](rules/Grok.list) | Grok（4 条） |
 | [LargeDownload.list](rules/LargeDownload.list) | 大文件下载（37 条） |
-| [OverseasDev.list](rules/OverseasDev.list) | 海外开发与工具（38 条） |
+| [OverseasDev.list](rules/OverseasDev.list) | 海外开发与工具（24 条） |
 | [OverseasSocial.list](rules/OverseasSocial.list) | 海外通讯社交（83 条） |
 | [Speedtest.list](rules/Speedtest.list) | 测速网站（16 条） |
 | [TRAE.list](rules/TRAE.list) | TRAE（23 条） |

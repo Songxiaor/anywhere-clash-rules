@@ -20,9 +20,7 @@ routing = 0
 2, video.twimg.com
 2, abs.twimg.com
 
-# ===== 阿里国际 / Qwen（亚洲节点直达，不绕美西）=====
-2, qwen.ai
-2, qwenlm.ai
+# ===== 阿里国际 =====
 2, alibabacloud.com
 
 # ===== 百科 / 技术文档 / 问答 / 资讯 =====
