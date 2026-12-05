@@ -391,3 +391,14 @@ payload:
   - DOMAIN-SUFFIX,youmind.com
   - DOMAIN-SUFFIX,youmind.site
   - DOMAIN-SUFFIX,zed.dev
+
+  # 2026-12-05 补充（对照 category-ai-!cn）
+  - DOMAIN-SUFFIX,searchgpt.com
+  - DOMAIN-SUFFIX,production-copilot-host-westus.webpubsub.azure.com
+  - DOMAIN-SUFFIX,deepwiki.org
+  - DOMAIN-SUFFIX,agentclientprotocol.com
+  - DOMAIN-SUFFIX,openspec.dev
+  - DOMAIN-SUFFIX,anythingllm.com
+  - DOMAIN-SUFFIX,comfyci.org
+  - DOMAIN-SUFFIX,gemma.ai
+  - DOMAIN-SUFFIX,vibes.ai

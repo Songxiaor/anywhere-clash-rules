@@ -354,3 +354,22 @@ routing = 0
 0, 24.199.123.28/32
 0, 64.23.132.171/32
 1, 2604:f20::/32
+
+# ===== 2026-12-05 补充（对照 category-ai-!cn） =====
+2, searchgpt.com
+2, crixet.com
+2, copilotprodattachments.blob.core.windows.net
+2, production-copilot-host-westus.webpubsub.azure.com
+2, deepwiki.org
+2, agentclientprotocol.com
+2, openspec.dev
+2, crewai.com
+2, anythingllm.com
+2, lmstudio.ai
+2, comfy.org
+2, comfyci.org
+2, comfyregistry.org
+2, gemma.ai
+2, aidemos.meta.com
+2, vibes.ai
+2, grazie.aws.intellij.net

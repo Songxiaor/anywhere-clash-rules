@@ -376,3 +376,22 @@ DOMAIN-SUFFIX,tosv.tiktokd.org
 # TRAE voice and marketplace assets.
 DOMAIN-SUFFIX,voice.ap-southeast-1.bytepluses.com
 DOMAIN-SUFFIX,p16-market-sg.ibyteimg.com
+
+# 2026-12-05 补充（对照 category-ai-!cn）
+DOMAIN-SUFFIX,searchgpt.com
+DOMAIN-SUFFIX,crixet.com
+DOMAIN-SUFFIX,copilotprodattachments.blob.core.windows.net
+DOMAIN-SUFFIX,production-copilot-host-westus.webpubsub.azure.com
+DOMAIN-SUFFIX,deepwiki.org
+DOMAIN-SUFFIX,agentclientprotocol.com
+DOMAIN-SUFFIX,openspec.dev
+DOMAIN-SUFFIX,crewai.com
+DOMAIN-SUFFIX,anythingllm.com
+DOMAIN-SUFFIX,lmstudio.ai
+DOMAIN-SUFFIX,comfy.org
+DOMAIN-SUFFIX,comfyci.org
+DOMAIN-SUFFIX,comfyregistry.org
+DOMAIN-SUFFIX,gemma.ai
+DOMAIN-SUFFIX,aidemos.meta.com
+DOMAIN-SUFFIX,vibes.ai
+DOMAIN-SUFFIX,grazie.aws.intellij.net
