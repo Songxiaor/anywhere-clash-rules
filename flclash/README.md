@@ -25,7 +25,7 @@
 | --- | --- |
 | [AppleDownload.list](rules/AppleDownload.list) | Apple 下载（13 条） |
 | [ChatGPT.list](rules/ChatGPT.list) | ChatGPT（23 条） |
-| [Claude.list](rules/Claude.list) | Claude（23 条） |
+| [Claude.list](rules/Claude.list) | Claude（43 条） |
 | [CnApp.list](rules/CnApp.list) | 国内应用（297 条） |
 | [CnAppAd.list](rules/CnAppAd.list) | 国内 App 去广告（82 条） |
 | [FastBrowse.list](rules/FastBrowse.list) | 高频极速浏览（46 条） |
