@@ -485,3 +485,91 @@ routing = 1
 2, skland.com
 2, seasun.com
 2, 9game.cn
+
+# ===== 生活·买菜商超：永辉 / 多点 =====
+2, yonghui.com.cn
+2, dmall.com
+
+# ===== 生活·出行：花小猪 / 嘀嗒 / 铁路 95306 / 亿通行 / Metro 大都会 / 团油 / ETCP 停车 =====
+2, huaxiaozhu.com
+2, didapinche.com
+2, 95306.cn
+2, ruubypay.com
+2, metroman.cn
+2, czb365.com
+2, etcp.cn
+
+# ===== 生活·酒店民宿：华住 / 锦江 / 亚朵 / 如家 / 途家 =====
+2, huazhu.com
+2, jinjiang.com
+2, yaduo.com
+2, homeinns.com
+2, tujia.com
+
+# ===== 生活·航司：海航 / 春秋 / 吉祥 / 厦航 / 深航 =====
+2, hnair.com
+2, ch.com
+2, juneyaoair.com
+2, xiamenair.com
+2, shenzhenair.com
+
+# ===== 生活·餐饮茶饮：喜茶 / 奈雪 / 蜜雪冰城 / 霸王茶姬 / 海底捞 / 肯德基 / 必胜客 =====
+2, heytea.com
+2, naixue.com
+2, mxbc.com
+2, chagee.com
+2, haidilao.com
+2, kfc.com.cn
+2, pizzahut.com.cn
+
+# ===== 生活·医疗健康：好大夫 / 微医 / 丁香园 / 阿里健康 / 春雨医生 =====
+2, haodf.com
+2, guahao.com
+2, dxy.cn
+2, dxy.com
+2, alihealth.cn
+2, chunyuyisheng.com
+
+# ===== 生活·快递物流：京东物流 / EMS / 中国邮政 / 德邦 / 快递100 =====
+2, jdl.com
+2, ems.com.cn
+2, chinapost.com.cn
+2, deppon.com
+2, kuaidi100.com
+
+# ===== 生活·租房缴费：自如 / 网上国网 / 南方电网 =====
+2, ziroom.com
+2, sgcc.com.cn
+2, csg.cn
+
+# ===== 生活·婚恋母婴二手：珍爱 / 世纪佳缘 / 宝宝树 / 爱回收 =====
+2, zhenai.com
+2, jiayuan.com
+2, babytree.com
+2, aihuishou.com
+
+# ===== 生活·汽车：易车 / 瓜子 / 理想 / 蔚来 / 小鹏 / 特斯拉中国 =====
+2, yiche.com
+2, bitauto.com
+2, guazi.com
+2, lixiang.com
+2, nio.cn
+2, xiaopeng.com
+2, tesla.cn
+
+# ===== 生活·家电智能家居：海尔 / 格力 / 天猫精灵 =====
+2, haier.com
+2, haier.net
+2, gree.com
+2, aligenie.com
+
+# ===== 生活·影音阅读工具：搜狐 / 七猫 / 墨迹天气 / 彩云天气 / 随手记 / 139 邮箱 / 123 云盘 / 淘票票 / 故宫 =====
+2, sohu.com
+2, qimao.com
+2, moji.com
+2, caiyunapp.com
+2, feidee.com
+2, 139.com
+2, 123pan.com
+2, taopiaopiao.com
+2, dpm.org.cn

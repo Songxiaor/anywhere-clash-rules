@@ -416,3 +416,79 @@ DOMAIN-SUFFIX,hypergryph.com
 DOMAIN-SUFFIX,skland.com
 DOMAIN-SUFFIX,seasun.com
 DOMAIN-SUFFIX,9game.cn
+# 生活·买菜商超：永辉 / 多点
+DOMAIN-SUFFIX,yonghui.com.cn
+DOMAIN-SUFFIX,dmall.com
+# 生活·出行：花小猪 / 嘀嗒 / 铁路 95306 / 亿通行 / Metro 大都会 / 团油 / ETCP 停车
+DOMAIN-SUFFIX,huaxiaozhu.com
+DOMAIN-SUFFIX,didapinche.com
+DOMAIN-SUFFIX,95306.cn
+DOMAIN-SUFFIX,ruubypay.com
+DOMAIN-SUFFIX,metroman.cn
+DOMAIN-SUFFIX,czb365.com
+DOMAIN-SUFFIX,etcp.cn
+# 生活·酒店民宿：华住 / 锦江 / 亚朵 / 如家 / 途家
+DOMAIN-SUFFIX,huazhu.com
+DOMAIN-SUFFIX,jinjiang.com
+DOMAIN-SUFFIX,yaduo.com
+DOMAIN-SUFFIX,homeinns.com
+DOMAIN-SUFFIX,tujia.com
+# 生活·航司：海航 / 春秋 / 吉祥 / 厦航 / 深航
+DOMAIN-SUFFIX,hnair.com
+DOMAIN-SUFFIX,ch.com
+DOMAIN-SUFFIX,juneyaoair.com
+DOMAIN-SUFFIX,xiamenair.com
+DOMAIN-SUFFIX,shenzhenair.com
+# 生活·餐饮茶饮：喜茶 / 奈雪 / 蜜雪冰城 / 霸王茶姬 / 海底捞 / 肯德基 / 必胜客
+DOMAIN-SUFFIX,heytea.com
+DOMAIN-SUFFIX,naixue.com
+DOMAIN-SUFFIX,mxbc.com
+DOMAIN-SUFFIX,chagee.com
+DOMAIN-SUFFIX,haidilao.com
+DOMAIN-SUFFIX,kfc.com.cn
+DOMAIN-SUFFIX,pizzahut.com.cn
+# 生活·医疗健康：好大夫 / 微医 / 丁香园 / 阿里健康 / 春雨医生
+DOMAIN-SUFFIX,haodf.com
+DOMAIN-SUFFIX,guahao.com
+DOMAIN-SUFFIX,dxy.cn
+DOMAIN-SUFFIX,dxy.com
+DOMAIN-SUFFIX,alihealth.cn
+DOMAIN-SUFFIX,chunyuyisheng.com
+# 生活·快递物流：京东物流 / EMS / 中国邮政 / 德邦 / 快递100
+DOMAIN-SUFFIX,jdl.com
+DOMAIN-SUFFIX,ems.com.cn
+DOMAIN-SUFFIX,chinapost.com.cn
+DOMAIN-SUFFIX,deppon.com
+DOMAIN-SUFFIX,kuaidi100.com
+# 生活·租房缴费：自如 / 网上国网 / 南方电网
+DOMAIN-SUFFIX,ziroom.com
+DOMAIN-SUFFIX,sgcc.com.cn
+DOMAIN-SUFFIX,csg.cn
+# 生活·婚恋母婴二手：珍爱 / 世纪佳缘 / 宝宝树 / 爱回收
+DOMAIN-SUFFIX,zhenai.com
+DOMAIN-SUFFIX,jiayuan.com
+DOMAIN-SUFFIX,babytree.com
+DOMAIN-SUFFIX,aihuishou.com
+# 生活·汽车：易车 / 瓜子 / 理想 / 蔚来 / 小鹏 / 特斯拉中国
+DOMAIN-SUFFIX,yiche.com
+DOMAIN-SUFFIX,bitauto.com
+DOMAIN-SUFFIX,guazi.com
+DOMAIN-SUFFIX,lixiang.com
+DOMAIN-SUFFIX,nio.cn
+DOMAIN-SUFFIX,xiaopeng.com
+DOMAIN-SUFFIX,tesla.cn
+# 生活·家电智能家居：海尔 / 格力 / 天猫精灵
+DOMAIN-SUFFIX,haier.com
+DOMAIN-SUFFIX,haier.net
+DOMAIN-SUFFIX,gree.com
+DOMAIN-SUFFIX,aligenie.com
+# 生活·影音阅读工具：搜狐 / 七猫 / 墨迹天气 / 彩云天气 / 随手记 / 139 邮箱 / 123 云盘 / 淘票票 / 故宫
+DOMAIN-SUFFIX,sohu.com
+DOMAIN-SUFFIX,qimao.com
+DOMAIN-SUFFIX,moji.com
+DOMAIN-SUFFIX,caiyunapp.com
+DOMAIN-SUFFIX,feidee.com
+DOMAIN-SUFFIX,139.com
+DOMAIN-SUFFIX,123pan.com
+DOMAIN-SUFFIX,taopiaopiao.com
+DOMAIN-SUFFIX,dpm.org.cn
