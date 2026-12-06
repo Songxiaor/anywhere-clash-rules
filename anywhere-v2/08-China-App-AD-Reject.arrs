@@ -103,3 +103,6 @@ routing = 2
 2, toponadss.com
 2, tanx.com
 2, miaozhen.com
+
+# ===== 测测 App 内置广告 / 统计插件（实测抓包）=====
+2, bridgeoos.com
