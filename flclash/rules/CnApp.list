@@ -492,3 +492,14 @@ DOMAIN-SUFFIX,139.com
 DOMAIN-SUFFIX,123pan.com
 DOMAIN-SUFFIX,taopiaopiao.com
 DOMAIN-SUFFIX,dpm.org.cn
+# 阿里系底层补充（淘宝闪购 / 口碑 / 阿里 CDN 与统计）
+DOMAIN-SUFFIX,koubei.com
+DOMAIN-SUFFIX,mmstat.com
+DOMAIN-SUFFIX,alikunlun.com
+DOMAIN-SUFFIX,alikunlun.net
+DOMAIN-SUFFIX,kunlunca.com
+DOMAIN-SUFFIX,alibabausercontent.com
+DOMAIN-SUFFIX,aliapp.org
+DOMAIN-SUFFIX,taobao.net
+DOMAIN-SUFFIX,alibaba-inc.com
+DOMAIN-SUFFIX,alibabadns.com

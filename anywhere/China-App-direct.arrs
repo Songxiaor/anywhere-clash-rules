@@ -573,3 +573,15 @@ routing = 1
 2, 123pan.com
 2, taopiaopiao.com
 2, dpm.org.cn
+
+# ===== 阿里系底层补充（淘宝闪购 / 口碑 / 阿里 CDN 与统计） =====
+2, koubei.com
+2, mmstat.com
+2, alikunlun.com
+2, alikunlun.net
+2, kunlunca.com
+2, alibabausercontent.com
+2, aliapp.org
+2, taobao.net
+2, alibaba-inc.com
+2, alibabadns.com
