@@ -1,0 +1,27 @@
+name = [专属] TRAE隔离
+routing = 0
+# TRAE / TRAE SOLO 独立隔离规则（建议单独绑定新加坡节点；不用 TRAE 可跳过）
+# Anywhere v3 标准订阅规则（0 跨文件重复；类型：0 IPv4 CIDR, 1 IPv6 CIDR, 2 域名后缀, 3 域名关键词）
+2, cdn-tos.bytedance.net
+2, copilot-cn.bytedance.net
+2, copilot-og.byteintl.net
+2, copilot-sg-og.byteintl.net
+2, copilot-sg.byteintl.net
+2, copilot.byteintl.net
+2, icube-api-sg.tiktok-row.net
+2, icube-api.bytedance.net
+2, ide-market-us.tiktok-row.net
+2, ide-market.bytedance.net
+2, ide-us.tiktok-row.net
+2, p-icube-feecback-oversea-sg.tiktok-row.net
+2, p16-market-sg.ibyteimg.com
+2, solo-deeplink.ai
+2, solo-web.tiktok-row.net
+2, tosv.tiktokd.org
+2, trae.ai
+2, trae.com
+2, traeai.us
+2, traeapi.us
+2, traecdn.us
+2, traecontent.com
+2, voice.ap-southeast-1.bytepluses.com

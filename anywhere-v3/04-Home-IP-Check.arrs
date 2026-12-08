@@ -1,0 +1,55 @@
+name = [家宽] IP纯净度检测
+routing = 0
+# ip.net.coffee / ipleak / ping0 / browserleaks / scamalytics / ipinfo / ipify 等检测站（须与 01 绑同一家宽节点）
+# Anywhere v3 标准订阅规则（0 跨文件重复；类型：0 IPv4 CIDR, 1 IPv6 CIDR, 2 域名后缀, 3 域名关键词）
+2, 2ip.io
+2, abuseipdb.com
+2, browserleaks.com
+2, browserscan.net
+2, cf-ns.com
+2, checkip.amazonaws.com
+2, db-ip.com
+2, fv.pro
+2, icanhazip.com
+2, ident.me
+2, ifconfig.co
+2, ifconfig.me
+2, ip-api.com
+2, ip.cn
+2, ip.gs
+2, ip.sb
+2, ip.skk.moe
+2, ip125.com
+2, ip138.com
+2, ip2location.com
+2, ipaddress.com
+2, ipaddress.my
+2, ipapi.co
+2, ipapi.is
+2, ipcheck.ing
+2, ipdata.co
+2, iphey.com
+2, ipify.org
+2, ipinfo.io
+2, ipip.net
+2, iplark.com
+2, ipleak.net
+2, iplocation.io
+2, iplocation.net
+2, ippure.com
+2, ipqualityscore.com
+2, ipregistry.co
+2, ipw.cn
+2, ipwho.is
+2, maxmind.com
+2, myip.com
+2, net.coffee
+2, ping0.cc
+2, pixelscan.net
+2, proxycheck.io
+2, scamalytics.com
+2, test-ipv6.com
+2, webshare.io
+2, whatismyip.com
+2, whatismyipaddress.com
+2, whoer.net

@@ -1,0 +1,23 @@
+name = [高速] 测速专用
+routing = 0
+# Speedtest / Fast / Cloudflare Speed / nPerf 等测速站（平时走默认，单测某节点时只切这一条）
+# Anywhere v3 标准订阅规则（0 跨文件重复；类型：0 IPv4 CIDR, 1 IPv6 CIDR, 2 域名后缀, 3 域名关键词）
+2, cdnst.net
+2, fast.com
+2, iperf.fr
+2, librespeed.org
+2, measurementlab.net
+2, mensura.cdn-apple.com
+2, meter.net
+2, nflxvideo.net
+2, nperf.com
+2, ooklaserver.net
+2, openspeedtest.com
+2, speed.cloudflare.com
+2, speed.hetzner.de
+2, speed.is
+2, speedcheck.org
+2, speedtest.net
+2, speedtestcustom.com
+2, testmy.net
+2, waveform.com

@@ -1,0 +1,54 @@
+name = [高速] 海外流媒体
+routing = 0
+# Disney+ / HBO Max / Prime Video / Hulu / Twitch / 巴哈姆特动画疯 / Abema / Crunchyroll（默认走港日高速，可按需切解锁地区）
+# Anywhere v3 标准订阅规则（0 跨文件重复；类型：0 IPv4 CIDR, 1 IPv6 CIDR, 2 域名后缀, 3 域名关键词）
+2, abema.io
+2, abema.tv
+2, aiv-cdn.net
+2, aiv-delivery.net
+2, ameba.jp
+2, apple.tv
+2, bahamut.com.tw
+2, bamgrid.com
+2, bbc.co.uk
+2, bbci.co.uk
+2, cbsi.com
+2, crunchyroll.com
+2, dazn-api.com
+2, dazn.com
+2, deezer.com
+2, disney-plus.net
+2, disney.com
+2, disneyplus.com
+2, dssott.com
+2, espn.com
+2, espncdn.com
+2, gamer.com.tw
+2, hayabusa.io
+2, hbo.com
+2, hbomax.com
+2, hbomaxcdn.com
+2, hulu.com
+2, huluim.com
+2, hulustream.com
+2, jtvnw.net
+2, max.com
+2, media-amazon.com
+2, now.com
+2, paramountplus.com
+2, peacocktv.com
+2, primevideo.com
+2, pv-cdn.net
+2, sndcdn.com
+2, soundcloud.com
+2, tidal.com
+2, ttvnw.net
+2, twitch.tv
+2, twitchcdn.net
+2, vimeo.com
+2, vimeocdn.com
+2, viu.com
+2, viu.tv
+2, vrv.co
+2, warnermediacdn.com
+2, youtubei.googleapis.com

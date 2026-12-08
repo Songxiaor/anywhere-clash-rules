@@ -1,0 +1,50 @@
+name = [高速] 高频极速浏览
+routing = 0
+# 常见海外资讯/百科/图床/设计/媒体 CDN（已去重 ggpht.com）
+# Anywhere v3 标准订阅规则（0 跨文件重复；类型：0 IPv4 CIDR, 1 IPv6 CIDR, 2 域名后缀, 3 域名关键词）
+2, alibabacloud.com
+2, archlinux.org
+2, arstechnica.com
+2, bbc.com
+2, behance.net
+2, bloomberg.com
+2, cdnjs.cloudflare.com
+2, cnn.com
+2, debian.org
+2, dev.to
+2, docs.python.org
+2, dribbble.com
+2, economist.com
+2, fonts.googleapis.com
+2, fonts.gstatic.com
+2, ft.com
+2, goodreads.com
+2, gravatar.com
+2, imdb.com
+2, imgur.com
+2, jsdelivr.net
+2, miro.medium.com
+2, nextjs.org
+2, nodejs.org
+2, nytimes.com
+2, pexels.com
+2, pixiv.net
+2, producthunt.com
+2, pximg.net
+2, react.dev
+2, reuters.com
+2, rottentomatoes.com
+2, substackcdn.com
+2, tailwindcss.com
+2, techcrunch.com
+2, theverge.com
+2, ubuntu.com
+2, unpkg.com
+2, unsplash.com
+2, vuejs.org
+2, wikimedia.org
+2, wikipedia.org
+2, wiktionary.org
+2, wired.com
+2, wsj.com
+2, ycombinator.com
