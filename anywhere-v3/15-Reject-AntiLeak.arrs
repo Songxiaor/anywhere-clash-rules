@@ -1,64 +1,7 @@
 name = [拒绝] 拦截IPv6与防绕过
 routing = 2
-# ::/0 拦截全部 IPv6 + 阻断 Apple iCloud 隐私中继（mask.icloud.com）+ FlClash 商业 App HttpDNS 拦截（已保留微信正常 DNS 防误伤，routing=2 自动拒绝）
+# ::/0 拦截全部 IPv6 + 阻断 Apple iCloud 隐私中继（mask.icloud.com）防绕过分流（不拦截阿里云/腾讯云 HttpDNS，避免萤石云、银行等国内 App 启动卡顿转圈）
 # Anywhere v3 标准订阅规则（0 跨文件重复；类型：0 IPv4 CIDR, 1 IPv6 CIDR, 2 域名后缀, 3 域名关键词）
-2, dns.jd.com
-2, dns.weibo.cn
-2, httpdns-api.aliyuncs.com
-2, httpdns-sc.aliyuncs.com
-2, httpdns.alicdn.com
-2, httpdns.baidu.com
-2, httpdns.baidubce.com
-2, httpdns.bilivideo.com
-2, httpdns.c.cdnhwc2.com
-2, httpdns.calorietech.com
-2, httpdns.meituan.com
-2, httpdns.music.163.com
-2, httpdns.n.netease.com
-2, httpdns.pro
-2, httpdns.push.oppomobile.com
-2, httpdns.volcengineapi.com
-2, httpdns.yunxindns.com
-2, httpsdns.baidu.com
-2, lofter.httpdns.c.163.com
 2, mask-h2.icloud.com
 2, mask.icloud.com
-2, music.httpdns.c.163.com
-0, 101.124.19.122/32
-0, 101.91.140.124/32
-0, 101.91.140.224/32
-0, 103.224.222.208/32
-0, 112.64.218.119/32
-0, 112.65.200.117/32
-0, 114.116.215.110/32
-0, 115.236.121.195/32
-0, 115.236.121.51/32
-0, 116.63.10.135/32
-0, 116.63.10.31/32
-0, 117.144.238.29/32
-0, 117.185.228.108/32
-0, 118.89.204.198/32
-0, 119.29.29.98/31
-0, 120.46.169.234/32
-0, 121.36.72.124/32
-0, 122.9.13.79/32
-0, 122.9.15.129/32
-0, 122.9.7.134/32
-0, 123.151.54.50/32
-0, 180.76.76.200/32
-0, 182.254.116.117/32
-0, 182.254.118.119/32
-0, 202.90.108.13/32
-0, 202.90.110.46/32
-0, 203.107.1.0/24
-0, 39.97.128.148/32
-0, 39.97.130.51/32
-0, 42.187.182.106/32
-0, 42.187.182.123/32
-0, 42.187.184.154/32
-0, 42.81.232.18/32
-0, 47.100.123.169/32
-0, 47.101.175.206/32
-0, 59.111.239.61/32
-0, 59.111.239.62/32
 1, ::/0

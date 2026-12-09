@@ -2,7 +2,7 @@
 
 > 适用客户端：macOS / iOS **Anywhere v2.7+**
 > 版本隔离：与旧版 `anywhere/`、`anywhere-v2/` 完全隔离，老客户零影响。
-> 规则总计：**15 个文件 / 2047 条规则 / 0 跨文件重复**。07–15 共 9 条导入后默认/自动生效免修改，客户只需配置前 4 条 `[家宽]`（及 05/06 按需）+ 顶部内置规则。
+> 规则总计：**15 个文件 / 1759 条规则 / 0 跨文件重复**。07–15 共 9 条导入后默认/自动生效免修改，客户只需配置前 4 条 `[家宽]`（及 05/06 按需）+ 顶部内置规则。
 
 ---
 
@@ -45,9 +45,9 @@
 | 10 | `[高速] 高频极速浏览` | 46 | **默认** *(免改)* | 常见海外图文资讯与媒体 CDN |
 | 11 | `[高速] 测速专用` | 19 | **默认** *(测单节点时切换)* | Speedtest/Fast/Cloudflare Speed 测速专用 |
 | 12 | `[直连] Apple下载` | 17 | **直连** *(自动)* | App Store 更新与 iCloud 同步 CDN（登录/支付仍在 02 走家宽） |
-| 13 | `[直连] 国内应用` | 565 | **直连** *(自动)* | 局域网 + 微信/视频号/抖音/B站/剪映/Kimi/国内银行电商全量补齐 |
-| 14 | `[拒绝] 国内App去广告` | 381 | **拒绝** *(自动)* | 国内广告联盟 SDK + 开屏竞价 + 零误杀广告域/IP |
-| 15 | `[拒绝] 拦截IPv6与防绕过` | 60 | **拒绝** *(自动)* | `::/0` 禁 IPv6 + 阻断 Apple 隐私中继 + 商业 App HttpDNS 拦截 |
+| 13 | `[直连] 国内应用` | 628 | **直连** *(自动)* | 局域网 + 微信/视频号/抖音/B站/剪映/Kimi/国内银行电商全量补齐 |
+| 14 | `[拒绝] 国内App去广告` | 87 | **拒绝** *(自动)* | 国内四大广告联盟 SDK + 14 家开屏竞价（零误伤，已去裸 IP） |
+| 15 | `[拒绝] 拦截IPv6与防绕过` | 3 | **拒绝** *(自动)* | `::/0` 禁 IPv6 + 阻断 Apple 隐私中继（不拦国内云 HttpDNS，防萤石云/银行转圈） |
 
 ### 逐条导入链接（GitHub Raw / 国内 jsDelivr 加速）
 
@@ -99,14 +99,14 @@
 - GitHub Raw：`https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v3/12-Direct-Apple.arrs`
 - 国内加速：`https://testingcf.jsdelivr.net/gh/Songxiaor/anywhere-clash-rules@main/anywhere-v3/12-Direct-Apple.arrs`
 
-#### 13. `[直连] 国内应用`（565 条 → **直连** *(自动)*）
+#### 13. `[直连] 国内应用`（628 条 → **直连** *(自动)*）
 - GitHub Raw：`https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v3/13-Direct-China-App.arrs`
 - 国内加速：`https://testingcf.jsdelivr.net/gh/Songxiaor/anywhere-clash-rules@main/anywhere-v3/13-Direct-China-App.arrs`
 
-#### 14. `[拒绝] 国内App去广告`（381 条 → **拒绝** *(自动)*）
+#### 14. `[拒绝] 国内App去广告`（87 条 → **拒绝** *(自动)*）
 - GitHub Raw：`https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v3/14-Reject-China-AD.arrs`
 - 国内加速：`https://testingcf.jsdelivr.net/gh/Songxiaor/anywhere-clash-rules@main/anywhere-v3/14-Reject-China-AD.arrs`
 
-#### 15. `[拒绝] 拦截IPv6与防绕过`（60 条 → **拒绝** *(自动)*）
+#### 15. `[拒绝] 拦截IPv6与防绕过`（3 条 → **拒绝** *(自动)*）
 - GitHub Raw：`https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v3/15-Reject-AntiLeak.arrs`
 - 国内加速：`https://testingcf.jsdelivr.net/gh/Songxiaor/anywhere-clash-rules@main/anywhere-v3/15-Reject-AntiLeak.arrs`
