@@ -2,7 +2,7 @@
 
 > 适用客户端：macOS / iOS **Anywhere v2.7+**
 > 版本隔离：与旧版 `anywhere/`、`anywhere-v2/` 完全隔离，老客户零影响。
-> 规则总计：**15 个文件 / 1759 条规则 / 0 跨文件重复**。07–15 共 9 条导入后默认/自动生效免修改，客户只需配置前 4 条 `[家宽]`（及 05/06 按需）+ 顶部内置规则。
+> 规则总计：**15 个文件 / 1764 条规则 / 0 跨文件重复 / 0 父子后缀吞噬**。07–15 共 9 条导入后默认/自动生效免修改，客户只需配置前 4 条 `[家宽]`（及 05/06 按需）+ 顶部内置规则。
 
 ---
 
@@ -27,9 +27,11 @@
 | **Google / X / TikTok / ChatGPT / Claude** | **主力纯净家宽** | 与 AI 生态和社交媒体统一单一纯净住宅 IP，零串 IP |
 | **YouTube / Telegram / Netflix / Spotify** | **`默认`** | 大流量流媒体与 TG 不占 100M 家宽口子 |
 
+> **Fail-Closed 兜底说明**：若将启动台「默认」设为主力家宽（防止未来未收录的新 AI/支付域名落入机房），并将 `07–11` 显式指给高速节点，`07` 已拆细 `cloudflare.com` / `githubusercontent.com` 并移除 `amazonaws.com` 及遥测父域，即使 `01–04` 留为「默认」也不会被 `07` 吞噬；仍建议同时将 `01–04` 显式绑定主力家宽形成双保险。
+
 ---
 
-## 三、15 条远程订阅链接（直接复制导入，无需在本地手建规则）
+## 三：15 条远程订阅链接（直接复制导入，无需在本地手建规则）
 
 | # | 显示名称 | 条数 | 路由绑定 | 说明 |
 | :-: | :--- | :-: | :--- | :--- |
@@ -39,7 +41,7 @@
 | 04 | `[家宽] IP纯净度检测` | 51 | **主力家宽** | ip.net.coffee/ipleak/ping0/browserleaks/scamalytics 纯净度检测 |
 | 05 | `[专属] TRAE隔离` | 23 | **新加坡单节点** *(按需)* | TRAE / TRAE SOLO 独立隔离 |
 | 06 | `[专属] 加密交易所(禁美国)` | 67 | **新加坡/台湾/日本** *(禁美国)* | Binance/OKX/Bybit/Bitget/Gate/Hyperliquid/Polymarket 防美国IP清退 |
-| 07 | `[高速] 开发与云服务` | 111 | **默认** *(免改)* | GitHub/npm/PyPI/Docker/AWS/CF/Vercel/Vultr + 海外 `.cn` 反误判 |
+| 07 | `[高速] 开发与云服务` | 116 | **默认** *(免改)* | GitHub/npm/PyPI/Docker/AWS/CF/Vercel/Vultr + 海外 `.cn` 反误判 |
 | 08 | `[高速] 大流量与游戏下载` | 116 | **默认** *(免改)* | GitHub Releases/HuggingFace/Ollama/Steam/Epic/PSN 大流量下载 |
 | 09 | `[高速] 海外流媒体` | 50 | **默认** *(可按需切解锁区)* | Disney+/HBO Max/Prime Video/Hulu/Twitch/动画疯/Abema |
 | 10 | `[高速] 高频极速浏览` | 46 | **默认** *(免改)* | 常见海外图文资讯与媒体 CDN |
@@ -75,7 +77,7 @@
 - GitHub Raw：`https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v3/06-Special-Crypto.arrs`
 - 国内加速：`https://testingcf.jsdelivr.net/gh/Songxiaor/anywhere-clash-rules@main/anywhere-v3/06-Special-Crypto.arrs`
 
-#### 07. `[高速] 开发与云服务`（111 条 → **默认** *(免改)*）
+#### 07. `[高速] 开发与云服务`（116 条 → **默认** *(免改)*）
 - GitHub Raw：`https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v3/07-Fast-Dev-Cloud.arrs`
 - 国内加速：`https://testingcf.jsdelivr.net/gh/Songxiaor/anywhere-clash-rules@main/anywhere-v3/07-Fast-Dev-Cloud.arrs`
 

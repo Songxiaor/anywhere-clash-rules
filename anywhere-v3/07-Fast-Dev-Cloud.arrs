@@ -3,28 +3,30 @@ routing = 0
 # GitHub / npm / PyPI / brew / Docker / AWS / Cloudflare / Vercel / Vultr / Hetzner / Notion / Figma + 海外 .cn 反误判（如 cloudcone.com.cn）
 # Anywhere v3 标准订阅规则（0 跨文件重复；类型：0 IPv4 CIDR, 1 IPv6 CIDR, 2 域名后缀, 3 域名关键词）
 2, 1password.com
-2, amazonaws.com
 2, atlassian.com
 2, atlassian.net
+2, avatars.githubusercontent.com
 2, aws.amazon.com
 2, bandwagonhost.com
 2, bitbucket.org
 2, bitwarden.com
+2, blog.cloudflare.com
 2, brew.sh
 2, bun.com
 2, bun.sh
 2, bwh81.net
+2, camo.githubusercontent.com
 2, canva.com
 2, cloudcone.com
 2, cloudcone.com.cn
-2, cloudflare.com
-2, cloudflareinsights.com
 2, cloudfront.net
 2, codeberg.org
+2, community.cloudflare.com
 2, crates.io
-2, datadoghq.com
+2, dash.cloudflare.com
 2, deno.com
 2, deno.dev
+2, developers.cloudflare.com
 2, digitalocean.com
 2, dmit.io
 2, docker.com
@@ -33,12 +35,12 @@ routing = 0
 2, figma.com
 2, fly.io
 2, ghcr.io
+2, gist.githubusercontent.com
 2, github.blog
 2, github.com
 2, github.dev
 2, github.io
 2, githubassets.com
-2, githubusercontent.com
 2, gitlab.com
 2, gitlab.io
 2, go.dev
@@ -78,6 +80,7 @@ routing = 0
 2, pnpm.io
 2, posthog.com
 2, postman.com
+2, private-user-images.githubusercontent.com
 2, proton.ch
 2, proton.me
 2, protonmail.com
@@ -87,10 +90,10 @@ routing = 0
 2, r2.dev
 2, racknerd.com
 2, railway.app
+2, raw.githubusercontent.com
 2, render.com
 2, rubygems.org
 2, rust-lang.org
-2, sentry.io
 2, slack-edge.com
 2, slack.com
 2, sstatic.net
@@ -102,6 +105,7 @@ routing = 0
 2, terraform.io
 2, trancy.org
 2, trello.com
+2, user-images.githubusercontent.com
 2, v.ps
 2, vercel.app
 2, vercel.com
@@ -112,4 +116,5 @@ routing = 0
 2, vscode-cdn.net
 2, vultr.com
 2, workers.dev
+2, www.cloudflare.com
 2, yarnpkg.com
