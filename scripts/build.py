@@ -131,7 +131,8 @@ def parse_arrs_text(text: str, exclude: set[str] | None = None) -> list[str]:
     return out
 
 
-def parse_payload_items(text: str) -> list[str]:
+def parse_payload_items(text: str, exclude: set[str] | None = None) -> list[str]:
+    excl = {x.lower() for x in (exclude or [])}
     items = []
     in_payload = False
     for raw in text.splitlines():
@@ -150,7 +151,17 @@ def parse_payload_items(text: str) -> list[str]:
             continue
         if line.startswith("- "):
             items.append(_normalize_item(line[2:].strip()))
-    return [x for x in items if x]
+    out = []
+    for item in items:
+        if not item:
+            continue
+        if excl:
+            parts = item.split(",")
+            val = parts[1].strip().lower() if len(parts) >= 2 else item.lower()
+            if item.lower() in excl or val in excl:
+                continue
+        out.append(item)
+    return out
 
 
 def _normalize_item(val: str) -> str:
@@ -200,7 +211,7 @@ def collect_source(src: dict, spec: dict, cache: dict) -> list[str]:
     text = cache[url]
     if kind == "arrs-url":
         return parse_arrs_text(text, exclude)
-    return parse_payload_items(text)
+    return parse_payload_items(text, exclude)
 
 
 def merge_rules(parts: list[list[str]]) -> list[str]:

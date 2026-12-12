@@ -22,7 +22,7 @@ FlClash 用户看 [`flclash/`](flclash/)：按 App 分组的模板，填入自�
 | 5 | `social` · 通讯社交 | 💬 通讯社交 | 109 | [yaml](https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/clash/social.yaml) |
 | 6 | `stream` · 海外媒体 | 📺 流媒体 | 460 | [yaml](https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/clash/stream.yaml) |
 | 7 | `reject` · 广告拦截 | 广告过滤 | 200290 | [yaml](https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/clash/reject.yaml) |
-| 8 | `direct` · 国内直连 | 全局直连 | 120683 | [yaml](https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/clash/direct.yaml) |
+| 8 | `direct` · 国内直连 | 全局直连 | 120682 | [yaml](https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/clash/direct.yaml) |
 | 9 | `proxy` · 代理列表 | 节点选择 | 28270 | [yaml](https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/clash/proxy.yaml) |
 
 国内镜像（把主机换掉即可）：

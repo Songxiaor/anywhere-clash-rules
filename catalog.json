@@ -68,7 +68,7 @@
     "policy": "DIRECT",
     "group": "全局直连",
     "behavior": "classical",
-    "count": 120683,
+    "count": 120682,
     "url": "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/clash/direct.yaml"
   },
   {

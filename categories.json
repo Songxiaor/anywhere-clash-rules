@@ -110,7 +110,7 @@
         { "kind": "loyal", "id": "icloud" },
         { "kind": "loyal", "id": "applications" },
         { "kind": "loyal", "id": "direct" },
-        { "kind": "loyal", "id": "lancidr" },
+        { "kind": "loyal", "id": "lancidr", "exclude": "fake-ip-cidr" },
         { "kind": "loyal", "id": "cncidr" }
       ]
     },
@@ -168,6 +168,9 @@
       "2001:67c:4e8::/48",
       "2001:b28:f23d::/48",
       "2001:b28:f23f::/48"
+    ],
+    "fake-ip-cidr": [
+      "198.18.0.0/15"
     ]
   }
 }

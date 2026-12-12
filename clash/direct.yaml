@@ -1,7 +1,7 @@
 # 国内直连 — 国内 App、国内 AI、Apple 下载/iCloud、局域网与 CN IP
 # Suggested policy: DIRECT
 # Clash group: 全局直连
-# Rules: 120683
+# Rules: 120682
 # behavior: classical
 # Built by scripts/build.py. Not auto-generated on push.
 payload:
@@ -110667,7 +110667,6 @@ payload:
   - IP-CIDR,192.0.2.0/24
   - IP-CIDR,192.88.99.0/24
   - IP-CIDR,192.168.0.0/16
-  - IP-CIDR,198.18.0.0/15
   - IP-CIDR,198.51.100.0/24
   - IP-CIDR,203.0.113.0/24
   - IP-CIDR,224.0.0.0/3
