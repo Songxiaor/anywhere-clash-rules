@@ -1,21 +1,33 @@
 name = [直连] Apple下载
 routing = 1
-# App Store 更新与 iCloud 照片/网盘同步 CDN（routing=1 自动直连；Apple ID 登录与支付已留在 02 走家宽）
+# App Store 安装包/更新/iCloud 同步 CDN + APNs 推送/OCSP 证书/时间同步等系统基础服务（routing=1 自动直连；Apple ID 登录、商店 API 与内购支付已留在 02 走家宽）
 # Anywhere v3 标准订阅规则（0 跨文件重复；类型：0 IPv4 CIDR, 1 IPv6 CIDR, 2 域名后缀, 3 域名关键词）
 2, aaplimg.com
 2, appldnld.apple.com
 2, apple-cloudkit.com
+2, captive.apple.com
 2, cdn-apple.com
+2, certs.apple.com
+2, crl.apple.com
+2, gdmf.apple.com
 2, gspe1-ssl.ls.apple.com
 2, icloud-content.com
 2, icloud.com
 2, iosapps.itunes.apple.com
 2, mesu.apple.com
 2, mzstatic.com
+2, ocsp.apple.com
+2, ocsp2.apple.com
 2, osxapps.itunes.apple.com
 2, pancake.apple.com
+2, push.apple.com
+2, swcatalog.apple.com
 2, swcdn.apple.com
 2, swdist.apple.com
+2, swscan.apple.com
+2, time-ios.apple.com
+2, time.apple.com
 2, updates-http.cdn-apple.com
 2, updates.cdn-apple.com
+2, valid.apple.com
 2, xp.apple.com

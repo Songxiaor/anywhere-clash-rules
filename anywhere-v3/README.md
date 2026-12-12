@@ -2,7 +2,7 @@
 
 > 适用客户端：macOS / iOS **Anywhere v2.7+**
 > 版本隔离：与旧版 `anywhere/`、`anywhere-v2/` 完全隔离，老客户零影响。
-> 规则总计：**15 个文件 / 1764 条规则 / 0 跨文件重复 / 0 父子后缀吞噬**。07–15 共 9 条导入后默认/自动生效免修改，客户只需配置前 4 条 `[家宽]`（及 05/06 按需）+ 顶部内置规则。
+> 规则总计：**15 个文件 / 1798 条规则 / 0 跨文件重复 / 0 父子后缀吞噬**。07–15 共 9 条导入后默认/自动生效免修改，客户只需配置前 4 条 `[家宽]`（及 05/06 按需）+ 顶部内置规则。
 
 ---
 
@@ -36,7 +36,7 @@
 | # | 显示名称 | 条数 | 路由绑定 | 说明 |
 | :-: | :--- | :-: | :--- | :--- |
 | 01 | `[家宽] AI核心与验证` | 381 | **主力家宽** | Claude/ChatGPT/Gemini/Antigravity/Grok/Cursor/Google(非YT)/X/人机校验 |
-| 02 | `[家宽] 美卡与海外支付` | 82 | **主力家宽** | PayPal/Stripe/Wise/Mercury/Chase/Amex/Revolut/Shopify 防冻卡 |
+| 02 | `[家宽] 美卡与海外支付` | 104 | **主力家宽** | PayPal/Stripe/Wise/Mercury/Chase/Amex/Shopify + Apple ID/App Store 商店与内购防风控 |
 | 03 | `[家宽] 海外社交媒体` | 78 | **主力家宽** | Discord/Reddit/IG/FB/WhatsApp/Threads/LinkedIn（不含 TG/X） |
 | 04 | `[家宽] IP纯净度检测` | 51 | **主力家宽** | ip.net.coffee/ipleak/ping0/browserleaks/scamalytics 纯净度检测 |
 | 05 | `[专属] TRAE隔离` | 23 | **新加坡单节点** *(按需)* | TRAE / TRAE SOLO 独立隔离 |
@@ -46,7 +46,7 @@
 | 09 | `[高速] 海外流媒体` | 50 | **默认** *(可按需切解锁区)* | Disney+/HBO Max/Prime Video/Hulu/Twitch/动画疯/Abema |
 | 10 | `[高速] 高频极速浏览` | 46 | **默认** *(免改)* | 常见海外图文资讯与媒体 CDN |
 | 11 | `[高速] 测速专用` | 19 | **默认** *(测单节点时切换)* | Speedtest/Fast/Cloudflare Speed 测速专用 |
-| 12 | `[直连] Apple下载` | 17 | **直连** *(自动)* | App Store 更新与 iCloud 同步 CDN（登录/支付仍在 02 走家宽） |
+| 12 | `[直连] Apple下载` | 29 | **直连** *(自动)* | App Store 下载/更新/iCloud CDN + APNs 推送/OCSP 证书/时间同步（商店与支付在 02 走家宽） |
 | 13 | `[直连] 国内应用` | 628 | **直连** *(自动)* | 局域网 + 微信/视频号/抖音/B站/剪映/Kimi/国内银行电商全量补齐 |
 | 14 | `[拒绝] 国内App去广告` | 87 | **拒绝** *(自动)* | 国内四大广告联盟 SDK + 14 家开屏竞价（零误伤，已去裸 IP） |
 | 15 | `[拒绝] 拦截IPv6与防绕过` | 3 | **拒绝** *(自动)* | `::/0` 禁 IPv6 + 阻断 Apple 隐私中继（不拦国内云 HttpDNS，防萤石云/银行转圈） |
@@ -57,7 +57,7 @@
 - GitHub Raw：`https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v3/01-Home-AI-Core.arrs`
 - 国内加速：`https://testingcf.jsdelivr.net/gh/Songxiaor/anywhere-clash-rules@main/anywhere-v3/01-Home-AI-Core.arrs`
 
-#### 02. `[家宽] 美卡与海外支付`（82 条 → **主力家宽**）
+#### 02. `[家宽] 美卡与海外支付`（104 条 → **主力家宽**）
 - GitHub Raw：`https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v3/02-Home-Finance-Pay.arrs`
 - 国内加速：`https://testingcf.jsdelivr.net/gh/Songxiaor/anywhere-clash-rules@main/anywhere-v3/02-Home-Finance-Pay.arrs`
 
@@ -97,7 +97,7 @@
 - GitHub Raw：`https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v3/11-Fast-Speedtest.arrs`
 - 国内加速：`https://testingcf.jsdelivr.net/gh/Songxiaor/anywhere-clash-rules@main/anywhere-v3/11-Fast-Speedtest.arrs`
 
-#### 12. `[直连] Apple下载`（17 条 → **直连** *(自动)*）
+#### 12. `[直连] Apple下载`（29 条 → **直连** *(自动)*）
 - GitHub Raw：`https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v3/12-Direct-Apple.arrs`
 - 国内加速：`https://testingcf.jsdelivr.net/gh/Songxiaor/anywhere-clash-rules@main/anywhere-v3/12-Direct-Apple.arrs`
 

@@ -1,6 +1,6 @@
 name = [家宽] 美卡与海外支付
 routing = 0
-# PayPal / Stripe / Wise / Mercury / Chase / Amex / Citi / BoA / Revolut / Payoneer / Shopify 等海外金融与支付风控域（锁死纯净家宽防冻卡）
+# PayPal / Stripe / Wise / Mercury / Chase / Amex / Citi / BoA / Revolut / Payoneer / Shopify + Apple ID 与 App Store 商店/内购控制面（不含下载 CDN，锁死纯净家宽防风控）
 # Anywhere v3 标准订阅规则（0 跨文件重复；类型：0 IPv4 CIDR, 1 IPv6 CIDR, 2 域名后缀, 3 域名关键词）
 2, adyen.com
 2, aexp-static.com
@@ -10,15 +10,23 @@ routing = 0
 2, amazon.com
 2, americanexpress.com
 2, amex.com
+2, amp-account.itunes.apple.com
+2, amp-api-edge.itunes.apple.com
+2, amp-api.itunes.apple.com
 2, appleid.apple.com
+2, apps.apple.com
+2, auth.itunes.apple.com
 2, bac-assets.com
+2, bag.itunes.apple.com
 2, bankofamerica.com
+2, beta.itunes.apple.com
 2, betterment.com
 2, bofa.com
 2, braintree-api.com
 2, braintreegateway.com
 2, braintreepayments.com
 2, brex.com
+2, buy.itunes.apple.com
 2, capitalone.com
 2, cash.app
 2, chase.com
@@ -27,6 +35,7 @@ routing = 0
 2, citi.com
 2, citibank.com
 2, citicards.com
+2, client-api.itunes.apple.com
 2, creditkarma.com
 2, discover.com
 2, ebay.com
@@ -36,10 +45,15 @@ routing = 0
 2, fastspring.com
 2, fico.com
 2, fidelity.com
+2, finance-app.itunes.apple.com
+2, fpinit.itunes.apple.com
+2, gsa.apple.com
 2, gumroad.com
 2, hsbc.com
 2, ibkr.com
 2, idmsa.apple.com
+2, inappcheck.itunes.apple.com
+2, init.itunes.apple.com
 2, interactivebrokers.com
 2, jpmorgan.com
 2, jpmorganchase.com
@@ -58,13 +72,18 @@ routing = 0
 2, paypal.me
 2, paypalcorp.com
 2, paypalobjects.com
+2, pd.itunes.apple.com
 2, plaid.com
 2, pnc.com
 2, ramp.com
 2, relayfi.com
 2, revolut.com
 2, robinhood.com
+2, sandbox.itunes.apple.com
 2, schwab.com
+2, se-edge.itunes.apple.com
+2, se.itunes.apple.com
+2, search.itunes.apple.com
 2, shop.app
 2, shopify.com
 2, shopifycdn.com
@@ -75,8 +94,10 @@ routing = 0
 2, stripe.network
 2, stripecdn.com
 2, tdbank.com
+2, testflight.apple.com
 2, transferwise.com
 2, transunion.com
+2, upp.itunes.apple.com
 2, usbank.com
 2, vanguard.com
 2, venmo.com
@@ -84,3 +105,4 @@ routing = 0
 2, wellsfargo.com
 2, wise.com
 2, worldpay.com
+3, -buy.itunes.apple.com
