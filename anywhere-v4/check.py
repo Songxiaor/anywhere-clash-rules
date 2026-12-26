@@ -52,8 +52,14 @@ def read_module():
             lines[2].startswith('description = '), 'module header')
     sections = '\n'.join(lines[3:]).split('[Routing]\n')
     require(len(sections) == 13 and sections[0] == '', 'expected 12 routing sets only')
+    standalone = sorted(ROOT.glob('*.arrs'))
+    require(len(standalone) == 12, 'expected 12 standalone .arrs files')
     seen, custom = set(), []
     for i, block in enumerate(sections[1:]):
+        path = standalone[i]
+        require(path.name.startswith(f'{i+1:02}-'), path.name)
+        require(path.read_text(encoding='utf-8').strip() == block.strip(),
+                f'{path.name} differs from module section {i+1}')
         name, seed, *rules = block.splitlines()
         require(name.startswith(f'name = {i+1:02} ') and 0 < len(rules) <= 100000, name)
         require(seed == f'routing = {max(0, i-9)}', name + ' routing')

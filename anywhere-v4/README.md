@@ -1,10 +1,86 @@
 # Anywhere V4
 
-一个用于 Anywhere 3.0 的路由模块，共 12 组、1,810 条规则。以 [V3](../anywhere-v3/) 为基础，V4 单独维护。模块不含代理节点、订阅凭据、MITM 脚本或证书。
+## 12 个独立订阅
 
-**请在准备切换时再导入。** 模块可能在导入后立即启用。先断开 Anywhere 的隧道，再导入、完成绑定并检查，最后按需连接。避免同时启用旧版散装规则与 V4。
+在 Anywhere 的「路由规则列表」中，每次添加下面一个 `.arrs` 链接。可以只订阅需要的组。12 组共 1,810 条规则，与 V4 模块内容相同。首次导入请按[绑定表](#第一次绑定)指定出口，特别留意 05 和 06。
 
-在「模块」里添加远程订阅，使用下面的地址。使用远程订阅可获取后续更新。
+**独立订阅和整包模块二选一。** 请勿与 V3 或包含相同规则的模块同时启用。更新独立订阅时，本地指定的出口会保留。
+
+**01 家宽 · AI、Google 与身份验证**
+
+```text
+https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v4/01-AI.arrs
+```
+
+**02 家宽 · 海外社交与内容运营**
+
+```text
+https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v4/02-Social.arrs
+```
+
+**03 家宽 · 海外金融与支付**
+
+```text
+https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v4/03-Finance.arrs
+```
+
+**04 家宽 · IP 质量检测**
+
+```text
+https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v4/04-IP-Check.arrs
+```
+
+**05 专属 · TRAE**
+
+```text
+https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v4/05-TRAE.arrs
+```
+
+**06 专属 · 加密交易所**
+
+```text
+https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v4/06-Crypto.arrs
+```
+
+**07 高速 · 开发、云服务与日常浏览**
+
+```text
+https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v4/07-Dev.arrs
+```
+
+**08 高速 · 大流量与游戏下载**
+
+```text
+https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v4/08-Download.arrs
+```
+
+**09 高速 · 海外流媒体**
+
+```text
+https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v4/09-Media.arrs
+```
+
+**10 高速 · 网络测速**
+
+```text
+https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v4/10-Speedtest.arrs
+```
+
+**11 直连 · Apple、国内应用与局域网**
+
+```text
+https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v4/11-Direct.arrs
+```
+
+**12 拒绝 · 广告与防绕过**
+
+```text
+https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v4/12-Reject.arrs
+```
+
+## 可选的整包模块
+
+`.amod` 地址供「模块」入口使用。把它粘贴到「路由规则列表」会提示 URL 无效。使用独立订阅时跳过此项。
 
 ```text
 https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v4/Anywhere-v4.amod
@@ -12,7 +88,7 @@ https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v
 
 ## 第一次绑定
 
-选「规则」模式，默认主节点选主力家宽链，国家分流选中国大陆。未命中的请求也会走家宽。以下设置需在客户端完成，模块文件无法指定你的节点。
+选「规则」模式，默认主节点选主力家宽链，国家分流选中国大陆。未命中的请求也会走家宽。以下设置需在客户端完成，订阅文件无法指定你的节点。
 
 | 内置服务 | 选择 |
 | --- | --- |
@@ -20,9 +96,9 @@ https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v
 | Google、TikTok | 保持「默认」，不要选 PROXY 或固定节点 |
 | YouTube、Telegram、Netflix、Spotify | 明确指定高速节点 |
 
-内置服务明确指定出口后，优先级高于模块。Google 和 TikTok 留在「默认」时，模块才能接管谷歌下载、广告、TRAE 和国内字节服务。同一层内，更具体的域名后缀优先。
+内置服务明确指定出口后，优先级高于自定义规则。Google 和 TikTok 留在「默认」时，自定义规则才能接管谷歌下载、广告、TRAE 和国内字节服务。同一层内，更具体的域名后缀优先。
 
-| 模块分组 | 条数 | 目标 |
+| 规则分组 | 条数 | 目标 |
 | --- | ---: | --- |
 | 01 家宽 · AI、Google 与身份验证 | 343 | 主力家宽 |
 | 02 家宽 · 海外社交与内容运营 | 115 | 主力家宽 |
@@ -58,10 +134,10 @@ python3 anywhere-v4/check.py
 python3 anywhere-v4/check.py --db "/Applications/Anywhere.app/Wrapper/Anywhere.app/AnywhereRules_AnywhereRules.bundle/Rules.db"
 ```
 
-第一条验证模块格式、初始动作、重复规则、CIDR、域名和业务样本。第二条只读加载本机应用包内的 9 项内置服务和 CN 数据，按上表模拟匹配。其他安装路径可通过 `--db` 指定。
+第一条检查 12 个独立订阅与模块逐组一致，并验证模块格式、初始动作、重复规则、CIDR、域名和业务样本。第二条只读加载本机应用包内的 9 项内置服务和 CN 数据，按上表模拟匹配。其他安装路径可通过 `--db` 指定。
 
 首次发布使用 Anywhere 3.0（444）的内置库检查了 1,753 个后缀、同等数量的子域名和 97 个独立场景。预期出口按家宽、专属地区、高速、直连和拒绝区分。同一类出口内的具体节点、真实流量、DNS 解析和远端连通性需要在实际客户端另行验证。
 
-更新时保持分组名称不变，Anywhere 按类型和组名保留本地绑定。要退回原方案，在客户端停用 V4 并恢复原来的内置绑定和 V3 规则即可。
+更新时保持分组名称不变，Anywhere 按类型和组名保留本地绑定。要退回原方案，在客户端停用已导入的 V4 规则或模块 并恢复原来的内置绑定和 V3 规则即可。
 
 参考 [Anywhere 模块格式](https://github.com/NodePassProject/Anywhere/blob/main/Documentations/Module.md) 和 [分流优先级](https://github.com/NodePassProject/Anywhere/blob/main/Documentations/Routing.md)。
