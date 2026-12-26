@@ -17,7 +17,12 @@ CASES = {
         api.anthropic.com claude.ai accounts.google.com gemini.google.com
         x.com api.tiktok.com www.tiktokv.com discord.com paypal.com api.stripe.com
         buy.itunes.apple.com p99-buy.itunes.apple.com pay.apple.com ping0.cc
-        api.ipify.org 24.199.123.28 199.59.148.8""",
+        api.ipify.org 24.199.123.28 199.59.148.8
+        login.microsoftonline.com account.microsoft.com challenges.cloudflare.com copilot-proxy.githubusercontent.com
+        www.medium.com www.qwen.ai www.qwenlm.ai finance-app.itunes.apple.com
+        sandbox.itunes.apple.com p37-buy.itunes.apple.com www.apple.com.cn.invalid
+        www.icloud.com.cn.invalid notapple.com.cn notpixabay.com notbilivideo.net
+        unlisted.githubusercontent.com bucket.s3.amazonaws.com unknown.cdn.invalid""",
     SG: """trae.ai api.trae.ai trae-api-sg.mchost.guru icube-api-sg.tiktok-row.net
         ide-us.tiktok-row.net p16-market-sg.ibyteimg.com tosv.tiktokd.org
         icube-api.bytedance.net solo-web.tiktok-row.net""",
@@ -28,15 +33,33 @@ CASES = {
         release-assets.githubusercontent.com huggingface.co registry-1.docker.io
         aws.amazon.com go.dev golang.org gcr.io cloudcone.com.cn miro.medium.com
         fast.com speed.cloudflare.com mensura.cdn-apple.com www.speedtest.net
-        www.disneyplus.com nflxvideo.net 155.133.224.2""",
+        www.disneyplus.com nflxvideo.net 155.133.224.2
+        www.macrumors.com www.theguardian.com www.9to5mac.com apnews.com
+        arxiv.org en.wikibooks.org www.wikidata.org www.pixabay.com www.freepik.com
+        mixkit.co www.svgrepo.com www.openstreetmap.org www.edx.org
+        www.swift.org www.blender.org www.ffmpeg.org static.crates.io dl.k8s.io
+        download.docker.com registry.k8s.io repo.anaconda.com cdn.kernel.org
+        dlcdn.apache.org download.swift.org mirror.ctan.org podbean.com
+        www.dailymotion.com www.bandcamp.com www.plex.tv tv.apple.com
+        www.alibabacloud.com""",
     DIRECT: """account.apple.com appleid.cdn-apple.com idmsa.apple.com gsa.apple.com
         appleid.apple.com swcdn.apple.com www.icloud.com push.apple.com
         bytedapm.com snssdk.com www.bilibili.com weixin.qq.com aliyuncs.com
-        api.ys7.com ezvizcloud.com douyin.com 192.168.5.1 10.3.2.1""",
+        api.ys7.com ezvizcloud.com douyin.com 192.168.5.1 10.3.2.1
+        www.apple.com.cn www.icloud.com.cn www.apple.com support.apple.com
+        p01-storage.icloud.com.cn p01.apzones.com configuration.apple.com
+        oscdn.apple.com swdownload.apple.com gc.apple.com music.apple.com
+        apps.apple.com podcasts.apple.com www.wechatpay.cn wxlivecdn.com
+        mmbizurl.cn sns-img.xhscdn.net xhsrcdn.com api.biliapi.com
+        i0.hdslb.com cn-test.bilivideo.net www.sina.com mail.126.com
+        p3.vlabimg.com static.doubaocdn.com vzuu.com www.qianwen.com
+        www.aliyun.com open.ys7.com home.mi.com mitvos.com www.miwifi.com
+        www.gitee.com www.36kr.com www.ithome.com www.baidustatic.com""",
     BLOCK: """adservice.google.com doubleclick.net googleadservices.com
         googlesyndication.com app-measurement.com ads.bilibili.com gdt.qq.com
         adash.man.aliyuncs.com mask.icloud.com mask-h2.icloud.com
-        2001:b28:f23f::1 2604:f20::1 2001:db8::1""",
+        2001:b28:f23f::1 2604:f20::1 2001:db8::1
+        cpro.baidustatic.com adashx.m.taobao.com ads3-normal-lq.zijieapi.com""",
 }
 
 
@@ -54,7 +77,7 @@ def read_module():
     require(len(sections) == 13 and sections[0] == '', 'expected 12 routing sets only')
     standalone = sorted(ROOT.glob('*.arrs'))
     require(len(standalone) == 12, 'expected 12 standalone .arrs files')
-    seen, custom = set(), []
+    seen, custom, groups = set(), [], []
     for i, block in enumerate(sections[1:]):
         path = standalone[i]
         require(path.name.startswith(f'{i+1:02}-'), path.name)
@@ -73,6 +96,23 @@ def read_module():
                 require(len(value) <= 253 and all(re.fullmatch(
                     r'[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?', l) for l in value.split('.')), line)
             custom.append((kind, value, ACTIONS[i]))
+            groups.append((kind, value, i+1))
+    # Check group selection separately: different groups can share one exit.
+    group_for = matcher(groups, None)
+    for number, hosts in {
+        1: 'chatgpt.com copilot-proxy.githubusercontent.com',
+        2: 'x.com www.tiktok.com',
+        3: 'pay.apple.com p99-buy.itunes.apple.com',
+        4: 'ping0.cc', 5: 'trae.ai', 6: 'api.bybit.com',
+        7: 'www.docker.com k8s.io swift.org gradle.org www.macrumors.com',
+        8: 'download.docker.com dl.k8s.io download.swift.org downloads.gradle.org',
+        9: 'tv.apple.com www.bandcamp.com',
+        10: 'speed.cloudflare.com',
+        11: 'www.apple.com.cn www.icloud.com.cn baidustatic.com',
+        12: 'cpro.baidustatic.com mask.icloud.com',
+    }.items():
+        for host in hosts.split():
+            require(group_for(host) == number, f'wrong custom group for {host}')
     return custom
 
 
