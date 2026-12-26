@@ -22,7 +22,12 @@ CASES = {
         www.medium.com www.qwen.ai www.qwenlm.ai finance-app.itunes.apple.com
         sandbox.itunes.apple.com p37-buy.itunes.apple.com www.apple.com.cn.invalid
         www.icloud.com.cn.invalid notapple.com.cn notpixabay.com notbilivideo.net
-        unlisted.githubusercontent.com bucket.s3.amazonaws.com unknown.cdn.invalid""",
+        unlisted.githubusercontent.com bucket.s3.amazonaws.com unknown.cdn.invalid
+        www.google.com www.gstatic.com suggestqueries.google.com
+        encrypted-tbn0.gstatic.com www.google.com.hk www.google.co.jp
+        unlisted-merchant.invalid api.tcloudbasegateway.com.invalid
+        shop.notyouzan.com.invalid gateway.example.invalid
+        www.paypal.com checkout.stripe.com""",
     SG: """trae.ai api.trae.ai trae-api-sg.mchost.guru icube-api-sg.tiktok-row.net
         ide-us.tiktok-row.net p16-market-sg.ibyteimg.com tosv.tiktokd.org
         icube-api.bytedance.net solo-web.tiktok-row.net""",
@@ -54,12 +59,36 @@ CASES = {
         i0.hdslb.com cn-test.bilivideo.net www.sina.com mail.126.com
         p3.vlabimg.com static.doubaocdn.com vzuu.com www.qianwen.com
         www.aliyun.com open.ys7.com home.mi.com mitvos.com www.miwifi.com
-        www.gitee.com www.36kr.com www.ithome.com www.baidustatic.com""",
+        www.gitee.com www.36kr.com www.ithome.com www.baidustatic.com
+        mp.weixin.qq.com servicewechat.com wx.qlogo.cn mmbiz.qpic.cn
+        wx.tenpay.com pay.weixin.qq.com weixinbridge.com wxcloudrun.com
+        wxgateway.com wxmpurl.cn tcloudbaseapp.com
+        mobilegw.alipay.com render.alipay.com auth.alipay.com mclient.alipay.com
+        applet.alipay.com mdn.alipayobjects.com gw.alipayobjects.com alipay.com.cn alipaydns.com
+        shop.hybrid.alipay-eco.com demo.api.tcloudbasegateway.com demo.storage.tcloudbase.com
+        demo.webapps.tcloudbase.com demo.service.tcloudbase.com demo.sh.run.tcloudbase.com
+        demo.ap-shanghai.tcb-api.tencentcloudapi.com demo.tcb.qcloud.la
+        demo.cos.ap-shanghai.myqcloud.com api.next.bspapp.com api.bspapp.com
+        demo.api-hz.cloudbasefunction.cn u.object.cloudrun.cloudbaseapp.cn demo.normal.cloudstatic.cn
+        open.youzan.com uic.youzan.com up.yzcdn.cn cdn2.weimob.com
+        qr.qmai.cn open.keruyun.com upload.qbox.me
+        wxpbase.chinaums.com gateway.95516.com www.allinpay.com pay.fuiou.com
+        vsi-api.shouqianba.com www.huifu.com open.lianlianpay.com www.jdpay.com
+        kyfw.12306.cn m.dianping.com www.meituan.com www.sf-express.com
+        www.haidilao.com api.jdl.com www.ele.me www.sankuai.com
+        www.diditaxi.com.cn web.qunarcdn.com static.c-ctrip.com www.sf.cn
+        apis.map.qq.com restapi.amap.com webapi.amap.com api.map.baidu.com
+        is1-ssl.mzstatic.com gspe12-cn-ssl.ls.apple.com apple-maps.cn
+        upload.example.oss-cn-hangzhou.aliyuncs.com up-z0.qiniup.com
+        iovip-z1.qiniuio.com static.obs.cn-east-3.myhuaweicloud.com
+        photos.obs.cn-north-4.myhuaweicloud.com""",
     BLOCK: """adservice.google.com doubleclick.net googleadservices.com
         googlesyndication.com app-measurement.com ads.bilibili.com gdt.qq.com
         adash.man.aliyuncs.com mask.icloud.com mask-h2.icloud.com
         2001:b28:f23f::1 2604:f20::1 2001:db8::1
-        cpro.baidustatic.com adashx.m.taobao.com ads3-normal-lq.zijieapi.com""",
+        cpro.baidustatic.com adashx.m.taobao.com ads3-normal-lq.zijieapi.com
+        ad.amap.com optimus-ads.amap.com
+        e.qq.com pgdt.gtimg.cn""",
 }
 
 
@@ -98,9 +127,9 @@ def read_module():
             custom.append((kind, value, ACTIONS[i]))
             groups.append((kind, value, i+1))
     # Check group selection separately: different groups can share one exit.
-    group_for = matcher(groups, None)
+    group_for = matcher(groups, None, fallback=None)
     for number, hosts in {
-        1: 'chatgpt.com copilot-proxy.githubusercontent.com',
+        1: 'chatgpt.com copilot-proxy.githubusercontent.com www.google.com suggestqueries.google.com',
         2: 'x.com www.tiktok.com',
         3: 'pay.apple.com p99-buy.itunes.apple.com',
         4: 'ping0.cc', 5: 'trae.ai', 6: 'api.bybit.com',
@@ -108,11 +137,18 @@ def read_module():
         8: 'download.docker.com dl.k8s.io download.swift.org downloads.gradle.org',
         9: 'tv.apple.com www.bandcamp.com',
         10: 'speed.cloudflare.com',
-        11: 'www.apple.com.cn www.icloud.com.cn baidustatic.com',
+        11: ('www.apple.com.cn www.icloud.com.cn baidustatic.com servicewechat.com '
+             'mobilegw.alipay.com shop.api-hz.cloudbasefunction.cn demo.api.tcloudbasegateway.com '
+             'up.yzcdn.cn wxpbase.chinaums.com qr.qmai.cn restapi.amap.com api.map.baidu.com '
+             'apis.map.qq.com demo.obs.cn-east-3.myhuaweicloud.com'),
         12: 'cpro.baidustatic.com mask.icloud.com',
     }.items():
         for host in hosts.split():
             require(group_for(host) == number, f'wrong custom group for {host}')
+    # These must remain outside custom suffixes. Built-in country rules are separate.
+    for host in ('unlisted-merchant.invalid', 'api.tcloudbasegateway.com.invalid',
+                 'up-na0.qiniup.com', 'demo.obs.ap-southeast-1.myhuaweicloud.com'):
+        require(group_for(host) is None, f'unexpected custom route for {host}')
     return custom
 
 
@@ -131,7 +167,7 @@ def service_rules(path):
             yield (2 if source in ('Google', 'TikTok') else 0), kind, value, SERVICES[source]
 
 
-def matcher(custom, db_path):
+def matcher(custom, db_path, fallback=HOME):
     # Explicit built-ins, explicit module, neutral services, then CN.
     tiers = [({}, {}, []) for _ in range(4)]
     rows = [(1, k, v, dest) for k, v, dest in custom]
@@ -170,7 +206,7 @@ def matcher(custom, db_path):
                     targets = set().union(*(keyword[k] for k in hits if len(k) == longest))
                     require(len(targets) == 1, 'ambiguous keyword ' + host)
                     return next(iter(targets))
-        return HOME
+        return fallback
     return match
 
 
