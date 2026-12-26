@@ -1,0 +1,11 @@
+2, netflix.ca
+2, netflix.com
+2, netflix.com.au
+2, netflix.com.edgesuite.net
+2, netflix.net
+2, netflixstudios.com
+2, nflxext.com
+2, nflximg.com
+2, nflximg.net
+2, nflxsearch.net
+2, nflxso.net

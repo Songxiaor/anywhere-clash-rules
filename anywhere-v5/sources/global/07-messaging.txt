@@ -1,0 +1,6 @@
+2, t.me
+2, telegra.ph
+2, telegram.dog
+2, telegram.me
+2, telegram.org
+2, telesco.pe

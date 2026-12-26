@@ -1,0 +1,13 @@
+2, agent-stores.s3.amazonaws.com
+2, agent-stores.s3.us-east-1.amazonaws.com
+2, anysphere-binaries.s3.us-east-1.amazonaws.com
+2, cursor-cdn.com
+2, cursor.blob.core.windows.net
+2, cursor.com
+2, cursor.sh
+2, cursorapi.com
+2, cursorvm.com
+2, grok.com
+2, grokbot.com
+2, grokipedia.com
+2, x.ai

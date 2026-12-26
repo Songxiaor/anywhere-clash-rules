@@ -1,0 +1,7 @@
+2, aliyuncs.com
+2, b01.azurefd.net
+2, blob.core.windows.net
+2, myhuaweicloud.com
+2, myqcloud.com
+2, qiniuio.com
+2, qiniup.com

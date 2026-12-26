@@ -1,0 +1,88 @@
+name: Anywhere V5
+on:
+  push:
+    branches: [main]
+    paths: ['anywhere-v5/**', '.github/workflows/anywhere-v5.yml']
+  pull_request:
+    paths: ['anywhere-v5/**', '.github/workflows/anywhere-v5.yml']
+  schedule:
+    - cron: '17 21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: anywhere-v5-${{ github.ref }}
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+    working-directory: anywhere-v5
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13'
+      - name: Validate snapshots, routing and generated subscriptions
+        run: |
+          python -B -m unittest discover -s tests -v
+          python -B tools/refresh.py --check
+          python -B tools/watch.py --check
+          python -B tools/build.py --check
+          python -B tools/check.py
+      - name: Test against the pinned Anywhere database
+        run: |
+          python -B tools/fetch_db.py "$RUNNER_TEMP/Rules.db"
+          python -B tools/check.py --db "$RUNNER_TEMP/Rules.db"
+      - name: Verify published URLs after a main push
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: python -B tools/verify_links.py --db "$RUNNER_TEMP/Rules.db"
+
+  update:
+    needs: test
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13'
+      - name: Check official dependency lists and refresh the voice IP snapshot
+        run: |
+          python -B tools/watch.py
+          python -B tools/refresh.py
+          python -B tools/build.py
+      - name: Test the candidate before publishing
+        run: |
+          python -B tools/fetch_db.py "$RUNNER_TEMP/Rules.db"
+          python -B -m unittest discover -s tests -v
+          python -B tools/check.py --db "$RUNNER_TEMP/Rules.db"
+          git diff --check
+      - name: Publish only verified generated changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- sources/ai/01-voice.txt reports/voice.json reports/manifest.json dist/01-AI.arrs
+          git diff --exit-code
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Anywhere V5: refresh verified OpenAI voice routes'
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/main
+      - name: Recheck live subscriptions
+        run: python -B tools/verify_links.py --db "$RUNNER_TEMP/Rules.db"

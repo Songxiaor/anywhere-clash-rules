@@ -1,0 +1,2 @@
+2, antigravity-cli-auto-updater-974169037036.us-central1.run.app
+2, antigravity-hub-auto-updater-974169037036.us-central1.run.app

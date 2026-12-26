@@ -1,0 +1,3 @@
+2, avatars.githubusercontent.com
+2, github.com
+2, github.githubassets.com

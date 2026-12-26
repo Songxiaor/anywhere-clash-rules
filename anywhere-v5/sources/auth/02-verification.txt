@@ -1,0 +1,10 @@
+2, arkoselabs.com
+2, challenges.cloudflare.com
+2, cloudflarecaptcha.com
+2, frompersona.com
+2, hcaptcha.com
+2, identrust.com
+2, recaptcha.net
+2, sift.com
+2, turnstile.cloudflare.com
+2, withpersona.com

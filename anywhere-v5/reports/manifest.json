@@ -1,0 +1,101 @@
+{
+  "total": 3178,
+  "groups": [
+    {
+      "file": "01-AI.arrs",
+      "url": "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v5/dist/01-AI.arrs",
+      "target": "home",
+      "rules": 1199,
+      "initial": 0,
+      "sha256": "d1ae5f8a3bbb1efe1d1e9844cb0f59c48460b8017fc0cfdbad670cf4a8937d34"
+    },
+    {
+      "file": "02-Auth-Google.arrs",
+      "url": "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v5/dist/02-Auth-Google.arrs",
+      "target": "home",
+      "rules": 80,
+      "initial": 0,
+      "sha256": "6f448048a3227082bca29f0026158a8fda28fc179b13c1e35fde02012286ca2d"
+    },
+    {
+      "file": "03-Social.arrs",
+      "url": "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v5/dist/03-Social.arrs",
+      "target": "home",
+      "rules": 107,
+      "initial": 0,
+      "sha256": "d022cdf34d5d8c57853862db7ffd21e57682faaa670ae71a7c1f193da37f8600"
+    },
+    {
+      "file": "04-Finance.arrs",
+      "url": "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v5/dist/04-Finance.arrs",
+      "target": "home",
+      "rules": 96,
+      "initial": 0,
+      "sha256": "b4a4f37e93152d26acf264d24b577c2863e874f5d3c6ec62399c196172ea7268"
+    },
+    {
+      "file": "05-TRAE.arrs",
+      "url": "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v5/dist/05-TRAE.arrs",
+      "target": "sg",
+      "rules": 24,
+      "initial": 0,
+      "sha256": "e9182799619f3bfae4f5ddb3cd90e91cc3f0bd26e5bfa0c5c28cf9bcb20cbfd2"
+    },
+    {
+      "file": "06-Crypto.arrs",
+      "url": "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v5/dist/06-Crypto.arrs",
+      "target": "regional",
+      "rules": 67,
+      "initial": 0,
+      "sha256": "e30f696434758a989474fe7ede3016f7dcfb648eccba24a335d0644afe30201f"
+    },
+    {
+      "file": "07-Global.arrs",
+      "url": "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v5/dist/07-Global.arrs",
+      "target": "fast",
+      "rules": 309,
+      "initial": 0,
+      "sha256": "888b54f69560097eb01d9100ac4e89d7c20341d6507f44d61dd0b9aa88d021c1"
+    },
+    {
+      "file": "08-Download.arrs",
+      "url": "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v5/dist/08-Download.arrs",
+      "target": "fast",
+      "rules": 151,
+      "initial": 0,
+      "sha256": "0efd1538dcc3c37865cb99d25b19a5fc621faaac93b475427d9870302a411af6"
+    },
+    {
+      "file": "09-Media.arrs",
+      "url": "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v5/dist/09-Media.arrs",
+      "target": "fast",
+      "rules": 108,
+      "initial": 0,
+      "sha256": "9eaad8c8827de45001fe2805e4b259c6437f167cbfa87f8e81dc93db2a104ded"
+    },
+    {
+      "file": "10-Apple-LAN.arrs",
+      "url": "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v5/dist/10-Apple-LAN.arrs",
+      "target": "direct",
+      "rules": 97,
+      "initial": 1,
+      "sha256": "3e4b54d5118c3e5ed42243840905404351d6f786a3baafd24629704c96d104a9"
+    },
+    {
+      "file": "11-China.arrs",
+      "url": "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v5/dist/11-China.arrs",
+      "target": "direct",
+      "rules": 850,
+      "initial": 1,
+      "sha256": "8564b31c52dfa28b98fa70687e9a54d3f891de976cf637a151f2ebdf19f1a5f3"
+    },
+    {
+      "file": "12-Reject.arrs",
+      "url": "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v5/dist/12-Reject.arrs",
+      "target": "reject",
+      "rules": 90,
+      "initial": 2,
+      "sha256": "e23992765300845303daf339dd35749135a86ad9860ed1db078628f14fca30f2"
+    }
+  ]
+}

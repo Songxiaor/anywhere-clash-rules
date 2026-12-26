@@ -1,0 +1,15 @@
+2, consensus.app
+2, duck.ai
+2, elicit.com
+2, exa.ai
+2, firecrawl.dev
+2, genspark.ai
+2, jina.ai
+2, perplexity.ai
+2, perplexity.com
+2, phind.com
+2, ppl-ai-file-upload.s3.amazonaws.com
+2, pplx-res.cloudinary.com
+2, pplx.ai
+2, tavily.com
+2, you.com

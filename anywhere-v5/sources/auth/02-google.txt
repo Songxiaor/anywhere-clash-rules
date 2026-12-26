@@ -1,0 +1,10 @@
+2, auth.cloud.google
+2, gmail.com
+2, google.com
+2, googleapis.com
+2, googlemail.com
+2, googlesource.com
+2, googleusercontent.com
+2, gstatic.com
+2, withgoogle.com
+2, www.google.com.hk
