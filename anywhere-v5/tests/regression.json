@@ -53,7 +53,10 @@
     "checkout.stripe.com",
     "unlisted-service.invalid",
     "github.com",
-    "aliyuncs.com"
+    "aliyuncs.com",
+    "www.binance.com",
+    "www.okx.com",
+    "api.bybit.com"
   ],
   "sg": [
     "trae.ai",
@@ -65,11 +68,6 @@
     "tosv.tiktokd.org",
     "icube-api.bytedance.net",
     "solo-web.tiktok-row.net"
-  ],
-  "regional": [
-    "www.binance.com",
-    "www.okx.com",
-    "api.bybit.com"
   ],
   "fast": [
     "r1---sn-example.googlevideo.com",

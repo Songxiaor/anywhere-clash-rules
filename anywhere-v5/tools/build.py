@@ -17,7 +17,7 @@ GROUPS = {
     3: ('03-Social.arrs', '海外社交与内容运营', 0, 'home', 100),
     4: ('04-Finance.arrs', '海外金融与支付', 0, 'home', 90),
     5: ('05-TRAE.arrs', 'TRAE', 0, 'sg', 23),
-    6: ('06-Crypto.arrs', '加密资产平台', 0, 'regional', 62),
+    6: ('06-Crypto.arrs', '加密资产平台', 0, 'home', 68),
     7: ('07-Global.arrs', '海外普通与开发服务', 0, 'fast', 300),
     8: ('08-Download.arrs', '大流量与软件下载', 0, 'fast', 145),
     9: ('09-Media.arrs', '海外流媒体', 0, 'fast', 100),

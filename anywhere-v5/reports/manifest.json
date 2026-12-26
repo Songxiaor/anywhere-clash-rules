@@ -1,5 +1,5 @@
 {
-  "total": 3178,
+  "total": 3179,
   "groups": [
     {
       "file": "01-AI.arrs",
@@ -44,10 +44,10 @@
     {
       "file": "06-Crypto.arrs",
       "url": "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v5/dist/06-Crypto.arrs",
-      "target": "regional",
-      "rules": 67,
+      "target": "home",
+      "rules": 68,
       "initial": 0,
-      "sha256": "e30f696434758a989474fe7ede3016f7dcfb648eccba24a335d0644afe30201f"
+      "sha256": "3a06f584e7630ac2ca2ba0846400db179b9950426d3650c354b7d43591511882"
     },
     {
       "file": "07-Global.arrs",

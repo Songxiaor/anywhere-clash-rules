@@ -185,7 +185,10 @@ def run(path, db, mainland=False):
            'auth.cloud.google github.com api.github.com accounts.spacexsi.com humb.apple.com '
            'us-central1-aiplatform.googleapis.com',
         3: 'x.com www.tiktok.com', 4: 'js.stripe.com pay.apple.com p99-buy.itunes.apple.com',
-        5: 'trae.ai solo-web.tiktok-row.net', 6: 'www.okx.com api.bybit.com',
+        5: 'trae.ai solo-web.tiktok-row.net',
+        6: 'www.okx.com bybit.com api.bybit.com api.bytick.com bycsi.com '
+           'bitget.com api.bitget.com bitgetapps.com infini.money www.infini.money '
+           'auth.infini.money help.infini.money developer.infini.money',
         7: 'www.docker.com speed.cloudflare.com fast.com', 8: 'codeload.github.com '
            'dl.google.com registry.npmjs.org release-assets.githubusercontent.com',
         9: 'www.youtube.com youtubei.googleapis.com r2.googlevideo.com netflix.com',
@@ -201,7 +204,8 @@ def run(path, db, mainland=False):
     for h in ('notopenai.example', 'claudette.example', 'antigravity.example',
               'api.openai.com.evil.example', 'api.openai.com.test.cn', 'notdouyin.example',
               'servicewechat.com.example', 'api.tcloudbasegateway.com.invalid',
-              'notapple.com.cn',
+              'notapple.com.cn', 'notinfini.money', 'infini.money.example',
+              'notbybit.com', 'bitget.com.invalid',
               'www.google.com.invalid', 'custom.us-west-2.amazonaws.com'):
         target, group, _ = router.route(h)
         require(group is None and target == 'home', f'unexpected custom or direct match {h}')
