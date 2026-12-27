@@ -158,7 +158,7 @@ def run(path, db, mainland=False):
     for target, hosts in regression.items():
         for h in hosts:
             expect('regression', h, target)
-    require(counts['regression'] == 274, 'truncated regression file')
+    require(counts['regression'] == 286, 'truncated regression file')
 
     fast = {'formulae.brew.sh', 'raw.githubusercontent.com', 'registry.npmjs.org',
             'antigravity-hub-auto-updater-974169037036.us-central1.run.app',

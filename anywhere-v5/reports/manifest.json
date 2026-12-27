@@ -1,5 +1,5 @@
 {
-  "total": 3179,
+  "total": 3191,
   "groups": [
     {
       "file": "01-AI.arrs",
@@ -85,9 +85,9 @@
       "file": "11-China.arrs",
       "url": "https://raw.githubusercontent.com/Songxiaor/anywhere-clash-rules/main/anywhere-v5/dist/11-China.arrs",
       "target": "direct",
-      "rules": 850,
+      "rules": 862,
       "initial": 1,
-      "sha256": "8564b31c52dfa28b98fa70687e9a54d3f891de976cf637a151f2ebdf19f1a5f3"
+      "sha256": "30396e29f2f52f2b0387e2cafbb01d3d9dcfb17ef22f9cbdad8a9e7b3bb6b3fa"
     },
     {
       "file": "12-Reject.arrs",
