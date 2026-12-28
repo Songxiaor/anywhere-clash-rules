@@ -1,0 +1,79 @@
+name: Loon V1
+on:
+  push:
+    branches: [main]
+    paths: ['loon/v1/**', '.github/workflows/loon-v1.yml']
+  pull_request:
+    paths: ['loon/v1/**', 'anywhere-v5/dist/**', 'flclash/rules/**', '.github/workflows/loon-v1.yml']
+  schedule:
+    - cron: '17 22 * * *'
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Anywhere V5']
+    branches: [main]
+    types: [completed]
+
+permissions:
+  contents: read
+concurrency:
+  group: loon-v1-${{ github.ref }}
+  cancel-in-progress: false
+defaults:
+  run:
+    shell: bash
+    working-directory: loon/v1
+
+jobs:
+  test:
+    if: github.event_name == 'push' || github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Check routing, UDP and reproducibility
+        run: |
+          python3 -B -m unittest discover -s tests -v
+          python3 -B tools/release.py
+      - name: Download every live subscription
+        if: github.event_name == 'push'
+        run: python3 -B tools/verify_links.py .
+  refresh:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      github.event.workflow_run.event != 'pull_request'))
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Validate a fresh candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -B -m unittest discover -s tests -v
+          python3 -B tools/release.py --refresh --write
+          python3 -B tools/release.py
+      - name: Publish only verified files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- dist reports config/external.json templates/remote-rule.conf
+          git diff --exit-code
+          git diff --cached --check
+          if git diff --cached --quiet; then
+            echo 'Already current' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Loon v1: refresh verified routes'
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/main
+      - name: Verify published subscriptions
+        run: python3 -B tools/verify_links.py .

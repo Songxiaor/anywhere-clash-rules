@@ -1,0 +1,266 @@
+[
+  {
+    "count": 5,
+    "file": "19-61-China-Advertising.list",
+    "policy": "REJECT",
+    "sha256": "3c429e98dd9bf5bec177800742483369d53f9c5475a8c762117f649c3844fc48"
+  },
+  {
+    "count": 4,
+    "file": "20-01-Security.list",
+    "policy": "REJECT",
+    "sha256": "f9a2ec187cb1d44b55d3a0a085576178d697e299f7e5ac179cf7d643d65fe3cc"
+  },
+  {
+    "count": 68,
+    "file": "20-02-Crypto.list",
+    "policy": "REJECT",
+    "sha256": "1df9f06d7a146678b93cba129de7ffa0acc756ebecb4668928bb6526658db342"
+  },
+  {
+    "count": 2,
+    "file": "20-03-HTTPDNS.list",
+    "policy": "REJECT",
+    "sha256": "a686a3a0fbc5855e58d181c86c903b76aa5768a4dc0aa4fc1ed96943fa575c34"
+  },
+  {
+    "count": 34,
+    "file": "20-60-Advertising.list",
+    "policy": "REJECT",
+    "sha256": "5d0dcbe8af929bf538c2553cae595131d355a52998a9ffe8cf39c5cfc382e4b3"
+  },
+  {
+    "count": 49,
+    "file": "20-61-China-Advertising.list",
+    "policy": "REJECT",
+    "sha256": "3689e358dde24281501f56576deea13be079b8537f853af39efa33dfcd6b54e7"
+  },
+  {
+    "count": 3,
+    "file": "49-22-Software-CDN.list",
+    "policy": "大流量下载",
+    "sha256": "63894bcf1a47fdd4af374b5bb072db0586775541f97538c222655967b4a339db"
+  },
+  {
+    "count": 1,
+    "file": "49-41-Developer.list",
+    "policy": "海外开发",
+    "sha256": "62bb61128f13e16700d007edba0a16377a7c4efa4f1e710ae7f056941c567e88"
+  },
+  {
+    "count": 1,
+    "file": "49-42-Global.list",
+    "policy": "海外普通",
+    "sha256": "d7b315015d13a20819349ebdb0527212b543ff2f6eb5b4e64c739d0fc47adffb"
+  },
+  {
+    "count": 1,
+    "file": "49-43-Front.list",
+    "policy": "前置 · 联通优选",
+    "sha256": "07063a273d0f93b1e6a205ccd00a98278812ef547d7889eb07933b1b70d97dc2"
+  },
+  {
+    "count": 8,
+    "file": "49-80-China-Apps.list",
+    "policy": "DIRECT",
+    "sha256": "0dc6716fca20f2c5f33e5af2e5d7b35711574c69cd7e0e4e1ad3a8de67f27fd7"
+  },
+  {
+    "count": 25,
+    "file": "49-81-China-Cloud.list",
+    "policy": "DIRECT",
+    "sha256": "f374b2554d4928ccf04ae60bdb4144e1b0dc0adc7e3a12333e6c9aa85e4a75d6"
+  },
+  {
+    "count": 95,
+    "file": "50-05-Finance.list",
+    "policy": "海外金融与支付",
+    "sha256": "a6ffd877e572ba553b3c351ded4a21b6020f85b74e0f4fc296e6668da067e32b"
+  },
+  {
+    "count": 61,
+    "file": "50-06-Auth.list",
+    "policy": "身份认证",
+    "sha256": "2e264921b7a40d563a3bb63fa389047c0a0730ef95c06911247ae9b341641c5a"
+  },
+  {
+    "count": 3,
+    "file": "50-07-Apple-Account.list",
+    "policy": "身份认证",
+    "sha256": "b3cd866314f50e15f6f06a3914a9e261e5d2b226bfa67ebfda78e8d35bf07ddc"
+  },
+  {
+    "count": 24,
+    "file": "50-10-ChatGPT.list",
+    "policy": "ChatGPT",
+    "sha256": "79cd9fee958df9aafa67a687d3590fd22509abe84529635884befa32a4190d83"
+  },
+  {
+    "count": 21,
+    "file": "50-11-Claude.list",
+    "policy": "Claude",
+    "sha256": "5dc0bef1e3f979d0ca6dd763797efd856ffdb21f88a5318def36d86397e127ec"
+  },
+  {
+    "count": 55,
+    "file": "50-12-Gemini.list",
+    "policy": "Gemini",
+    "sha256": "075c4dd3b34ef84ef4561d456e50749cf775d495b3e40632c029b6f93b6eff05"
+  },
+  {
+    "count": 5,
+    "file": "50-13-Grok.list",
+    "policy": "Grok",
+    "sha256": "3818ced15d69862f7b3f37411d782ead216bac1adbac8023eb8f4c33c77e3592"
+  },
+  {
+    "count": 16,
+    "file": "50-14-Copilot.list",
+    "policy": "Copilot",
+    "sha256": "30ebccbb228d78f9cb3869c5c5bbc2bb61d56f25937425a294b0ce732475b62b"
+  },
+  {
+    "count": 24,
+    "file": "50-15-TRAE.list",
+    "policy": "TRAE",
+    "sha256": "353b55a462a703655e7c5102c65824233b03fd2e88485f965c325c8915e2ef6c"
+  },
+  {
+    "count": 861,
+    "file": "50-16-AI-Voice.list",
+    "policy": "ChatGPT",
+    "sha256": "e108295f956d364baf831293cbb141dee346a6e10dc480803cd5dec5c8124f9f"
+  },
+  {
+    "count": 238,
+    "file": "50-17-AI-General.list",
+    "policy": "AI 综合",
+    "sha256": "1624d2f1b1e790c1b563dcd92d8c07f9c566dfbca23f8ef7e47fad7fd7d48360"
+  },
+  {
+    "count": 43,
+    "file": "50-20-Network-Check.list",
+    "policy": "IP 检测与测速",
+    "sha256": "98532477079382772e2a49dd7f0837091fea28dfef88b567a6df41f086013af1"
+  },
+  {
+    "count": 86,
+    "file": "50-21-Download.list",
+    "policy": "大流量下载",
+    "sha256": "462e6923eaa5a57ca168dcbc94df2e027dd89e00adc52bda43b5fb55f47ede3e"
+  },
+  {
+    "count": 49,
+    "file": "50-22-Software-CDN.list",
+    "policy": "大流量下载",
+    "sha256": "e3153046665fad869aa2564f0b8ad28c317f17925b45fce6fe2f394fe29323ec"
+  },
+  {
+    "count": 6,
+    "file": "50-30-Telegram.list",
+    "policy": "Telegram",
+    "sha256": "d7ac7e87fb308d78ad03f87a0a279490dd7c2027ceb53e7d64326ff76c0c9978"
+  },
+  {
+    "count": 32,
+    "file": "50-31-X.list",
+    "policy": "X",
+    "sha256": "9745efbacfbee3f2be0372286f8c033cadb3f1d3d5e9db42d59b7ca1d5677286"
+  },
+  {
+    "count": 17,
+    "file": "50-32-TikTok.list",
+    "policy": "TikTok",
+    "sha256": "abed92aa4f6d251c7b2b1a78f436df0cdade64689de2ca8011d6cfc5eb43745d"
+  },
+  {
+    "count": 14,
+    "file": "50-33-YouTube.list",
+    "policy": "YouTube",
+    "sha256": "29469309d60abcccc1771ec811d9f22af24f1076e15a88246a60370f74d5529d"
+  },
+  {
+    "count": 12,
+    "file": "50-34-Netflix.list",
+    "policy": "Netflix",
+    "sha256": "e3ae73e3a247921441b824311a9744dbd1c61c77bb17e36cc189b9e7b0f8d600"
+  },
+  {
+    "count": 85,
+    "file": "50-35-Spotify.list",
+    "policy": "海外影音",
+    "sha256": "a1f90f506ce70a11d2d42147d9cc4f3081406f16f004fa9f984ca49f805d68d0"
+  },
+  {
+    "count": 65,
+    "file": "50-37-Social.list",
+    "policy": "海外社交",
+    "sha256": "842d073d409d3b27e49fb48e5a1999e578744bee07517c2183438247b669aa85"
+  },
+  {
+    "count": 36,
+    "file": "50-40-Google.list",
+    "policy": "家宽出口",
+    "sha256": "256938bf2c62f2cedf24c03f583203e5c6b7b7e5e18bbb8333cfa32453a83cb0"
+  },
+  {
+    "count": 61,
+    "file": "50-41-Developer.list",
+    "policy": "海外开发",
+    "sha256": "9f41a6b2abade00d343ba487312e7744a1be69ed3b4877f0ded8f6a538f97a12"
+  },
+  {
+    "count": 233,
+    "file": "50-42-Global.list",
+    "policy": "海外普通",
+    "sha256": "86ea05277b761ff6a32cea19e4b45b0dc6d42d9fd09c6458bd80790ac20445f9"
+  },
+  {
+    "count": 7,
+    "file": "50-43-Front.list",
+    "policy": "前置 · 联通优选",
+    "sha256": "6aeb8e7bd2b0b20dd72937a41cfbcf2ed7475be2445e11c7da64212a9514e6bd"
+  },
+  {
+    "count": 80,
+    "file": "50-70-Apple.list",
+    "policy": "Apple 服务",
+    "sha256": "74a1d350c34a622fb727ec636af03ddb74a4ac76c53c437f675b68b58f8b86e7"
+  },
+  {
+    "count": 816,
+    "file": "50-80-China-Apps.list",
+    "policy": "DIRECT",
+    "sha256": "b6cb314885e484bf9b73f9ac0a8f86a5287807dbb8209b73cf47c5d9bd2911c4"
+  },
+  {
+    "count": 54,
+    "file": "50-81-China-Cloud.list",
+    "policy": "DIRECT",
+    "sha256": "3eca78a6e23e75915a73847f83ff173cb7cccb6c2b8e43094a7762223f75f442"
+  },
+  {
+    "count": 1,
+    "file": "50-90-China.list",
+    "policy": "DIRECT",
+    "sha256": "db29eaa29abef2bdc42483f4258c4c32a3800ca1676028215e5de180589fa464"
+  },
+  {
+    "count": 1,
+    "file": "80-10-ChatGPT.list",
+    "policy": "ChatGPT",
+    "sha256": "8db9c3badbcf315aef31605eb01c9a16c95a2300d551a020e605fd3385e4dab2"
+  },
+  {
+    "count": 2,
+    "file": "80-12-Gemini.list",
+    "policy": "Gemini",
+    "sha256": "21326aba3987d3bad9e64751c48afa2e1aad0e2c2ee4ebd7f3a231a7f2f82d0b"
+  },
+  {
+    "count": 1,
+    "file": "99-90-China.list",
+    "policy": "DIRECT",
+    "sha256": "e36a8324986765e584827cda1db9db6aa890dd687398a8431d1442943598e1a5"
+  }
+]

@@ -1,0 +1,8 @@
+{
+ "01-Security":"REJECT","02-Crypto":"REJECT","03-HTTPDNS":"REJECT","05-Finance":"海外金融与支付","06-Auth":"身份认证","07-Apple-Account":"身份认证",
+ "10-ChatGPT":"ChatGPT","11-Claude":"Claude","12-Gemini":"Gemini","13-Grok":"Grok","14-Copilot":"Copilot","15-TRAE":"TRAE","16-AI-Voice":"ChatGPT","17-AI-General":"AI 综合",
+ "20-Network-Check":"IP 检测与测速","21-Download":"大流量下载","22-Software-CDN":"大流量下载",
+ "30-Telegram":"Telegram","31-X":"X","32-TikTok":"TikTok","33-YouTube":"YouTube","34-Netflix":"Netflix","35-Spotify":"海外影音","36-Media":"海外影音","37-Social":"海外社交",
+ "40-Google":"家宽出口","41-Developer":"海外开发","42-Global":"海外普通","43-Front":"前置 · 联通优选",
+ "60-Advertising":"REJECT","61-China-Advertising":"REJECT","70-Apple":"Apple 服务","80-China-Apps":"DIRECT","81-China-Cloud":"DIRECT","90-China":"DIRECT"
+}
